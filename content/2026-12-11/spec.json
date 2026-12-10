@@ -1,0 +1,28 @@
+{
+  "01-chipotle-burrito-vs-bowl-US": {"slides": [
+    {"kind": "hook", "kicker": "Chipotle", "title": "Burrito or bowl? The wrap alone is 320 calories.", "body": "Same fillings, two very different totals. Numbers from Chipotle's own nutrition facts."},
+    {"kind": "card", "kicker": "The flour tortilla", "big": "320", "title": "calories", "body": "More than the chicken (180) or the white rice (210) that goes inside it."},
+    {"kind": "card", "kicker": "A chicken bowl", "big": "655", "title": "calories", "body": "Chicken 180 + white rice 210 + black beans 130 + cheese 110 + fresh tomato salsa 25."},
+    {"kind": "card", "kicker": "Same order as a burrito", "big": "975", "title": "calories", "body": "655 + the 320 tortilla. Same food, wrapped."},
+    {"kind": "card", "kicker": "What the extras add", "title": "Chips are the big one.", "body": "Chips 540\nGuacamole 230\nQueso blanco 120\nSour cream 110\nCheese 110"},
+    {"kind": "card", "kicker": "Lightest add-ons", "big": "20", "big_color": "green", "title": "fajita veggies", "body": "Fresh tomato salsa is 25. Both add volume for very little."},
+    {"cta": true, "foot": "Sources: Chipotle US nutrition facts (chipotle.com, OCT-2024 edition; same values in the JUL-2022 edition). Tortilla 320; chicken 180, white rice 210, black beans 130 (4 oz); cheese 110 (1 oz); fresh tomato salsa 25; chips 540; guacamole 230; queso blanco 120 (entree); sour cream 110; fajita veggies 20."}
+  ]},
+  "02-mee-siam-rebus-soto-SG": {"slides": [
+    {"kind": "hook", "kicker": "Malay hawker stall", "title": "Mee siam, mee rebus or mee soto? A 261-calorie gap.", "body": "Numbers from KK Hospital dietitians via HealthXchange."},
+    {"kind": "card", "kicker": "Mee siam (655 g)", "big": "694", "title": "calories", "body": "The highest of the three."},
+    {"kind": "card", "kicker": "Mee rebus (571 g)", "big": "571", "title": "calories", "body": "123 fewer than mee siam."},
+    {"kind": "card", "kicker": "Mee soto (541 g)", "big": "433", "big_color": "green", "title": "calories", "body": "261 fewer than mee siam. A clear soup does a lot here."},
+    {"kind": "card", "kicker": "Bee hoon soto (902 g)", "big": "359", "big_color": "green", "title": "calories", "body": "The biggest bowl by weight, and the lightest by calories."},
+    {"cta": true, "foot": "Sources: HealthXchange (SingHealth), Best and Worst Singapore Hawker Malay Breakfast Foods, data from KK Women's and Children's Hospital Dept of Nutrition and Dietetics: mee siam 694 kcal (655 g), mee rebus 571 kcal (571 g), mee soto 433 kcal (541 g), bee hoon soto 359 kcal (902 g)."}
+  ]},
+  "03-prata-naan-murtabak-SG": {"slides": [
+    {"kind": "hook", "kicker": "Indian breads", "title": "One roti john has more calories than 3 plain prata.", "body": "Prata, chapati, naan, murtabak, roti john. Numbers from KK Hospital dietitians via HealthXchange."},
+    {"kind": "card", "kicker": "Chapati (60 g)", "big": "187", "big_color": "green", "title": "calories", "body": "The lightest bread on the list."},
+    {"kind": "card", "kicker": "Plain prata / kosong (70 g)", "big": "209", "title": "calories", "body": "Per piece. Two kosong is 418."},
+    {"kind": "card", "kicker": "Naan (131 g)", "big": "357", "title": "calories", "body": "Close to two plain prata."},
+    {"kind": "card", "kicker": "Mutton murtabak (211 g)", "big": "373", "title": "calories", "body": "Per serving as listed."},
+    {"kind": "card", "kicker": "Roti john (252.5 g)", "big": "721", "title": "calories", "body": "Three plain prata come to 627."},
+    {"cta": true, "foot": "Sources: HealthXchange (SingHealth), Best and Worst Singapore Hawker Indian Breads, data from KK Women's and Children's Hospital Dept of Nutrition and Dietetics: roti prata plain 209 kcal (70 g), chapati 187 kcal (60 g), naan 357 kcal (131 g), mutton murtabak 373 kcal (211 g), roti john 721 kcal (252.5 g)."}
+  ]}
+}
