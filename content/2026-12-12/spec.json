@@ -1,0 +1,28 @@
+{
+  "01-pf-changs-noodles-rice-US": {"slides": [
+    {"kind": "hook", "kicker": "P.F. Chang's", "title": "The chicken pad thai is 1,480 calories.", "body": "Noodles, rice and entrées compared. Numbers from P.F. Chang's own nutrition page."},
+    {"kind": "card", "kicker": "Chicken Pad Thai", "big": "1,480", "title": "calories", "body": "The highest of the chicken noodle and rice dishes here."},
+    {"kind": "card", "kicker": "Fried Rice with Chicken", "big": "1,020", "title": "calories", "body": "460 fewer than the pad thai."},
+    {"kind": "card", "kicker": "Lo Mein Chicken", "big": "860", "title": "calories", "body": "620 fewer than the pad thai. Same chicken, different noodles."},
+    {"kind": "card", "kicker": "Entrées", "title": "Orange Chicken 1,260.\nMongolian Beef 680.", "body": "Buddha's Feast is 480. Add 8 oz of rice: brown 250, white 290."},
+    {"kind": "card", "kicker": "Lightest starter", "big": "70", "big_color": "green", "title": "hot & sour soup, cup", "body": "A cup before the main adds very little."},
+    {"cta": true, "foot": "Sources: P.F. Chang's Menu Nutritionals, pfchangs.com (revised October 2025), traditional-sized dishes, 1 serving: Chicken Pad Thai 1480; Fried Rice with Chicken 1020; Lo Mein Chicken 860; Orange Chicken 1260; Mongolian Beef 680; Buddha's Feast 480; Hot & Sour Soup Cup 70; Brown Rice (8 oz) 250; White Rice (8 oz) 290."}
+  ]},
+  "02-dry-vs-soup-noodles-SG": {"slides": [
+    {"kind": "hook", "kicker": "Noodle stall", "title": "Dry or soup? It can swing 128 calories.", "body": "Wonton mee, bak chor mee, fishball noodles, prawn mee. Numbers from KK Hospital dietitians via HealthXchange."},
+    {"kind": "card", "kicker": "Wonton mee, dry (330 g)", "big": "411", "title": "calories", "body": "Soup version (545 g): 290.\n121 fewer."},
+    {"kind": "card", "kicker": "Bak chor mee, dry (311 g)", "big": "511", "title": "calories", "body": "Soup version (597 g): 383.\n128 fewer."},
+    {"kind": "card", "kicker": "The exception: fishball noodles", "title": "Dry 370.\nSoup 551.", "body": "The soup bowl here weighs 798 g, more than twice the dry plate (327 g). Bowl size matters too."},
+    {"kind": "card", "kicker": "Prawn mee, soup (574 g)", "big": "294", "big_color": "green", "title": "calories", "body": "About the same as wonton mee soup (290)."},
+    {"cta": true, "foot": "Sources: HealthXchange (SingHealth), Best and Worst Singapore Hawker Chinese Food series, data from KK Women's and Children's Hospital Dept of Nutrition and Dietetics: wonton mee dry 411 kcal (330 g), soup 290 kcal (545 g); minced pork noodle dry 511 kcal (311 g), soup 383 kcal (597 g); fishball noodle dry 370 kcal (327 g), soup 551 kcal (798 g); prawn mee soup 294 kcal (574 g)."}
+  ]},
+  "03-dim-sum-per-piece-SG": {"slides": [
+    {"kind": "hook", "kicker": "Dim sum", "title": "One fried spring roll has more calories than two har gao.", "body": "Per piece, by weight. Numbers from KK Hospital dietitians via HealthXchange."},
+    {"kind": "card", "kicker": "Har gao (18 g)", "big": "27", "big_color": "green", "title": "calories", "body": "Steamed prawn dumpling. Two come to 54."},
+    {"kind": "card", "kicker": "Siew mai (16 g)", "big": "29", "big_color": "green", "title": "calories", "body": "Also steamed. Almost the same as har gao."},
+    {"kind": "card", "kicker": "You tiao with octopus paste (18 g)", "big": "61", "title": "calories", "body": "Same weight as a har gao, more than twice the calories."},
+    {"kind": "card", "kicker": "Spring roll, deep fried (22 g)", "big": "70", "title": "calories", "body": "More than two har gao (54)."},
+    {"kind": "card", "kicker": "Bak chang (132 g)", "big": "276", "title": "calories", "body": "One rice dumpling is about the same as ten har gao (270)."},
+    {"cta": true, "foot": "Sources: HealthXchange (SingHealth), Best and Worst Singapore Hawker Chinese Food: Dim Sum, Char Kway Teow and More, data from KK Women's and Children's Hospital Dept of Nutrition and Dietetics: har gao 27 kcal (18 g), siew mai 29 kcal (16 g), you tiao stuffed with octopus paste 61 kcal (18 g), spring roll deep fried 70 kcal (22 g), bak chang 276 kcal (132 g)."}
+  ]}
+}

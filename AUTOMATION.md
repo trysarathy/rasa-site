@@ -57,3 +57,7 @@ Slots (Asia/Singapore): 9:30 AM (US evening, use the US/takeout video here), 12:
 - Dal: plain vs dal makhani vs dal tadka
 - Panda Express: lightest full plate
 - Boba milk tea: 100% vs 50% vs 0% sugar
+- Dim sum per piece: har gao vs siew mai vs spring roll vs bak chang
+- Dry vs soup noodles: wonton mee, bak chor mee, fishball noodles
+- P.F. Chang's: pad thai vs fried rice vs lo mein
+- Duck rice: skin on vs skin off, vs char siew rice and fried rice (HealthXchange duck rice page)
