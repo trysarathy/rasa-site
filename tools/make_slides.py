@@ -2,13 +2,17 @@
 
 usage: python3 make_slides.py spec.json out_dir
 spec.json = {"set-name": {"slides": [ {kind, kicker?, big?, title?, body?, foot?, big_color?}, ... ]}, ...}
-kind is "hook" (dark) or "card" (cream). big_color "green" marks a saving. Add {"cta": true} to
+kind is "hook" (dark), "card" (cream), "photo" (full-bleed photo with the title over it: needs
+"image") or "shot" (title above a phone screenshot of the app: needs "image"). "image" is a path
+relative to the repo root, e.g. assets/app/kopi.png or assets/photos/2026-12-13/laksa.jpg. big_color "green" marks a saving. Add {"cta": true} to
 append the standard Rasa call-to-action slide; its "foot" must list the sources.
 
 Every number on a slide comes from a checked source (listed on each set's last slide).
 """
-from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+import os
+ROOT = Path(__file__).resolve().parent.parent
 
 W, H = 1080, 1920
 F = "/usr/share/fonts/opentype/inter/"
@@ -41,8 +45,67 @@ def block(draw, text, fnt, fill, y, gap=1.18, x=96, width=W - 192):
     return y
 
 
-def slide(kind, kicker=None, big=None, title=None, body=None, foot=None, big_color=None, cta=None):
-    """kind: 'hook' (dark) or 'card' (cream)."""
+def footer(d, sub):
+    d.text((96, H - 150), "rasa", font=font("InterDisplay-ExtraBold.otf", 46), fill=RED)
+    d.text((96 + d.textlength("rasa ", font=font("InterDisplay-ExtraBold.otf", 46)), H - 140),
+           "· calories for the food you actually eat", font=font("Inter-Medium.otf", 30), fill=sub)
+
+
+def photo_slide(image, title, kicker=None, body=None, **_):
+    """Full-bleed photo, dark fade at the top, big white title over it. Slide 1 of most sets."""
+    img = ImageOps.fit(Image.open(ROOT / image).convert("RGB"), (W, H))
+    fade = Image.new("L", (1, H))
+    for yy in range(H):
+        t = max(0.0, 1 - yy / 1100)
+        fade.putpixel((0, yy), int(215 * t))
+    img = Image.composite(Image.new("RGB", (W, H), "#000000"), img, fade.resize((W, H)))
+    d = ImageDraw.Draw(img)
+    y = 230
+    if kicker:
+        y = block(d, kicker.upper(), font("Inter-Bold.otf", 40), "#FFB59E", y) + 24
+    y = block(d, title, font("InterDisplay-Black.otf", 118), "#FFFFFF", y, gap=1.08) + 30
+    if body:
+        block(d, body, font("Inter-SemiBold.otf", 52), "#F2ECE6", y, gap=1.3)
+    return img
+
+
+def shot_slide(image, title, kicker=None, foot=None, **_):
+    """Title on dark, then a phone screenshot of the app with rounded corners and a soft shadow."""
+    img = Image.new("RGB", (W, H), DARK)
+    d = ImageDraw.Draw(img)
+    y = 150
+    if kicker:
+        y = block(d, kicker.upper(), font("Inter-Bold.otf", 40), RED, y) + 20
+    y = block(d, title, font("InterDisplay-ExtraBold.otf", 84), "#FFFFFF", y, gap=1.1) + 40
+    sh = Image.open(ROOT / image).convert("RGB")
+    bottom = H - 230
+    pw = 760
+    ph = int(sh.height * pw / sh.width)
+    sh = sh.resize((pw, ph), Image.LANCZOS)
+    avail = bottom - y
+    if ph > avail:  # crop the bottom of the phone screen, keep the top (dish + calories + chips)
+        sh = sh.crop((0, 0, pw, avail)); ph = avail
+    x = (W - pw) // 2
+    mask = Image.new("L", (pw, ph), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, pw - 1, ph - 1), 44, fill=255)
+    shadow = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(shadow).rounded_rectangle((x, y + 14, x + pw, y + ph + 14), 44, fill=160)
+    shadow = shadow.filter(ImageFilter.GaussianBlur(24))
+    img = Image.composite(Image.new("RGB", (W, H), "#000000"), img, shadow)
+    img.paste(sh, (x, y), mask)
+    d = ImageDraw.Draw(img)
+    if foot:
+        d.text((96, H - 200), foot, font=font("Inter-Regular.otf", 28), fill="#CFC6BD")
+    footer(d, "#CFC6BD")
+    return img
+
+
+def slide(kind, kicker=None, big=None, title=None, body=None, foot=None, big_color=None, cta=None, image=None):
+    """kind: 'hook' (dark), 'card' (cream), 'photo' or 'shot'."""
+    if kind == "photo":
+        return photo_slide(image, title, kicker, body)
+    if kind == "shot":
+        return shot_slide(image, title, kicker, foot)
     bg = DARK if kind == "hook" else CREAM
     fg = "#FFFFFF" if kind == "hook" else INK
     sub = "#CFC6BD" if kind == "hook" else QUIET
@@ -62,9 +125,7 @@ def slide(kind, kicker=None, big=None, title=None, body=None, foot=None, big_col
         ff = font("Inter-Regular.otf", 30)
         n = len(wrap(d, foot, ff, W - 192))
         block(d, foot, ff, sub, H - 190 - n * int(30 * 1.35), gap=1.35)
-    d.text((96, H - 150), "rasa", font=font("InterDisplay-ExtraBold.otf", 46), fill=RED)
-    d.text((96 + d.textlength("rasa ", font=font("InterDisplay-ExtraBold.otf", 46)), H - 140),
-           "· calories for the food you actually eat", font=font("Inter-Medium.otf", 30), fill=sub)
+    footer(d, sub)
     return img
 
 
