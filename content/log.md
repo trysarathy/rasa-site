@@ -24,3 +24,13 @@ Buffer drafts made 2026-12-11 run (folder content/2026-12-12):
 - YouTube Shorts: pf-changs 6b1bf05e43afa77c5339aa75, noodles 6b1bf05fa2410f7c17090630
 - X: build-in-public 6b1bf05f640e74ab1bc81425, P.F. Chang's fact 6b1bf06043afa77c5339aa79
 - Note: the 7 drafts from the 2026-12-10 run (Chipotle, mee siam, prata) were still unapproved at this run, also aimed at 12-12. Approve one set for 12-12 and push the other to 12-13.
+| 2026-12-13 (drafts) | 01-sushi-rolls-ranked-US | Rank these: 5 sushi rolls (format: Rank these, slide 1 app shot) | Benihana Food Nutritional Information, benihana.com (Jan 2025) |
+| 2026-12-13 (drafts) | 02-chicken-vs-duck-rice-SG | This vs that: chicken rice vs duck rice, skin off, char siew rice (slide 1 app shot) | HealthXchange Best and Worst Singapore Hawker Chinese Food: Duck Rice, Fishball Noodle and More, KKH dietitians |
+| 2026-12-13 (drafts) | 03-teh-kosong-SG | One word saves X: teh tarik vs teh vs teh-O vs teh-C kosong (slide 1 app shot) | HPB iDAT app per cup, as reported by Mothership (Feb 2015) |
+
+Buffer drafts made 2026-12-12 run (folder content/2026-12-13):
+- TikTok: sushi 6b1d4225669944ad5fd357d8, chicken/duck rice 6b1d4226e4127730e15f1950, teh 6b1d42266424bceeb217f711
+- YouTube Shorts: sushi 6b1d4227f30f22d706c6e716, chicken/duck rice 6b1d4227669944ad5fd3584d
+- X: build-in-public 6b1d4228f30f22d706c6e717, duck rice fact 6b1d4228669944ad5fd35aa8
+- Inbox: both Drive folders empty this run, so formats came from the starting bank and slide 1 used app screenshots.
+- Note: 14 drafts from the 12-10 and 12-11 runs were still unapproved; nothing posted on 12-12. Panda Express's own page now shows Orange Chicken 560 (6.2 oz), different from the 490 used on 12-10/11; app number worth re-checking.
