@@ -1,0 +1,14 @@
+[
+ {
+  "query": "california",
+  "dish": "California roll",
+  "mods": [],
+  "out": "assets/app/california-roll.png"
+ },
+ {
+  "query": "teh tarik",
+  "dish": "Teh tarik",
+  "mods": [],
+  "out": "assets/app/teh-tarik.png"
+ }
+]

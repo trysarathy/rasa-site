@@ -1,0 +1,131 @@
+{
+ "01-sushi-rolls-ranked-US": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/california-roll.png",
+    "kicker": "Sushi night",
+    "title": "Rank these 5 sushi rolls",
+    "foot": "App figure (8 pcs): Rasa estimate. Ranking: Benihana menu, Jan 2025."
+   },
+   {
+    "kind": "card",
+    "kicker": "#5 Lowest",
+    "big": "240",
+    "title": "Cucumber roll",
+    "body": "5.3 oz roll at Benihana."
+   },
+   {
+    "kind": "card",
+    "kicker": "#4",
+    "big": "280",
+    "title": "California roll",
+    "body": "7 oz. Crab mix, avocado, rice."
+   },
+   {
+    "kind": "card",
+    "kicker": "#3 The surprise",
+    "big": "330",
+    "title": "Shrimp tempura roll",
+    "body": "Fried, but not #2. That's spicy tuna: 340."
+   },
+   {
+    "kind": "card",
+    "kicker": "#1 Highest of the 5",
+    "big": "510",
+    "title": "Dragon roll",
+    "body": "11 oz. About the same as a cucumber roll plus a California roll (520)."
+   },
+   {
+    "cta": true,
+    "foot": "Sources: Benihana Food Nutritional Information, benihana.com (Jan 2025), per roll: cucumber 240 (5.3 oz), California 280 (7 oz), shrimp tempura 330 (7 oz), spicy tuna 340 (6 oz), dragon 510 (11 oz). App figure on slide 1 is a Rasa estimate."
+   }
+  ]
+ },
+ "02-chicken-vs-duck-rice-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/chickenrice-default.png",
+    "kicker": "Hawker lunch",
+    "title": "Chicken rice or duck rice?"
+   },
+   {
+    "kind": "card",
+    "kicker": "Chicken rice",
+    "big": "607",
+    "title": "Roasted, with skin",
+    "body": "382 g plate."
+   },
+   {
+    "kind": "card",
+    "kicker": "Duck rice",
+    "big": "673",
+    "title": "Roasted, with skin",
+    "body": "410 g plate. 66 kcal more than chicken rice."
+   },
+   {
+    "kind": "card",
+    "kicker": "The swap",
+    "big": "-143",
+    "big_color": "green",
+    "title": "Duck rice, skin removed",
+    "body": "530 kcal (350 g). Now lower than chicken rice."
+   },
+   {
+    "kind": "card",
+    "kicker": "Char siew rice",
+    "big": "605",
+    "title": "Almost a tie with chicken rice",
+    "body": "327 g plate."
+   },
+   {
+    "cta": true,
+    "foot": "Sources: HealthXchange (SingHealth), Best and Worst Singapore Hawker Chinese Food: Duck Rice, Fishball Noodle and More, data from KK Women's and Children's Hospital Dept of Nutrition and Dietetics: chicken rice roasted with skin 607 kcal (382 g); duck rice roasted with skin 673 kcal (410 g); duck rice skin removed 530 kcal (350 g); char siew rice 605 kcal (327 g)."
+   }
+  ]
+ },
+ "03-teh-kosong-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/teh-tarik.png",
+    "kicker": "Kopitiam order",
+    "title": "Teh tarik: 229. Teh-C kosong: 26."
+   },
+   {
+    "kind": "card",
+    "kicker": "Per cup",
+    "big": "229",
+    "title": "Teh tarik",
+    "body": "Condensed milk and sugar, pulled."
+   },
+   {
+    "kind": "card",
+    "kicker": "Per cup",
+    "big": "153",
+    "title": "Teh",
+    "body": "Condensed milk."
+   },
+   {
+    "kind": "card",
+    "kicker": "Per cup",
+    "big": "113",
+    "title": "Teh-O",
+    "body": "Sugar, no milk."
+   },
+   {
+    "kind": "card",
+    "kicker": "One word: kosong",
+    "big": "26",
+    "big_color": "green",
+    "title": "Teh-C kosong",
+    "body": "Teh-C is 129. Add \"kosong\" (no sugar): 26.\n103 kcal less, every cup."
+   },
+   {
+    "cta": true,
+    "foot": "Sources: Health Promotion Board iDAT app, per cup, as reported by Mothership (Feb 2015): teh tarik 229, teh 153, teh-C 129, teh-O 113, teh-C kosong 26 kcal."
+   }
+  ]
+ }
+}
