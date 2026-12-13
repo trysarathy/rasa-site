@@ -1,0 +1,133 @@
+{
+ "01-boba-toppings-ranked-SG-US": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/boba-default.png",
+    "kicker": "Boba run",
+    "title": "Rank these 4 boba toppings",
+    "foot": "Toppings: Mount Alvernia Hospital, What's in My Bubble Tea?"
+   },
+   {
+    "kind": "card",
+    "kicker": "#4 Lightest",
+    "big": "31",
+    "title": "Aloe vera",
+    "body": "Per serving of topping."
+   },
+   {
+    "kind": "card",
+    "kicker": "#3",
+    "big": "89",
+    "title": "Pudding jelly",
+    "body": "Almost 3x the aloe vera."
+   },
+   {
+    "kind": "card",
+    "kicker": "#2",
+    "big": "156",
+    "title": "Tapioca pearls",
+    "body": "Close to half of a full-sugar 500 ml milk tea with pearls (335)."
+   },
+   {
+    "kind": "card",
+    "kicker": "#1 The surprise",
+    "big": "203",
+    "title": "Milk foam",
+    "body": "More than the pearls."
+   },
+   {
+    "cta": true,
+    "foot": "Sources: Mount Alvernia Hospital, What's in My Bubble Tea? (mtalvernia.sg): aloe vera 31, pudding jelly 89, tapioca pearls 156, milk foam 203 kcal; 500 ml milk tea with pearls, full sugar, 335 kcal (also HPB via HealthXchange)."
+   }
+  ]
+ },
+ "02-hokkien-mee-vs-laksa-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/hokkien-mee.png",
+    "kicker": "Hawker dinner",
+    "title": "Hokkien mee or laksa?",
+    "foot": "App figure: Rasa estimate. Slides: HealthXchange / KKH."
+   },
+   {
+    "kind": "card",
+    "kicker": "Fried Hokkien prawn mee",
+    "big": "522",
+    "title": "442 g plate",
+    "body": "Fried, but not the heaviest here."
+   },
+   {
+    "kind": "card",
+    "kicker": "Laksa lemak",
+    "big": "591",
+    "title": "540 g bowl",
+    "body": "69 kcal more than Hokkien mee. The coconut milk gravy adds up."
+   },
+   {
+    "kind": "card",
+    "kicker": "The swap",
+    "big": "383",
+    "big_color": "green",
+    "title": "Lor mee",
+    "body": "Same 540 g bowl as the laksa.\n208 kcal less."
+   },
+   {
+    "kind": "card",
+    "kicker": "Same list, heaviest plate",
+    "big": "907",
+    "title": "Fried rice",
+    "body": "428 g plate."
+   },
+   {
+    "cta": true,
+    "foot": "Sources: HealthXchange (SingHealth), Best and Worst Singapore Hawker Chinese Food: Hokkien Mee, Lor Mee and More, with KK Women's and Children's Hospital dietitians: fried Hokkien prawn mee 522 kcal (442 g); laksa lemak 591 kcal (540 g); lor mee 383 kcal (540 g); fried rice 907 kcal (428 g)."
+   }
+  ]
+ },
+ "03-biryani-guess-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/chicken-biryani.png",
+    "kicker": "Guess the calories",
+    "title": "Chicken biryani: 877. Mutton?",
+    "foot": "HealthXchange / KKH hawker data."
+   },
+   {
+    "kind": "card",
+    "kicker": "Mutton dum biryani",
+    "big": "1,142",
+    "title": "859 g plate",
+    "body": "265 kcal more than chicken biryani (488 g). It's also a much bigger plate."
+   },
+   {
+    "kind": "card",
+    "kicker": "On the side: chicken masala",
+    "big": "860",
+    "title": "455 g serving",
+    "body": "Chicken in a rich gravy."
+   },
+   {
+    "kind": "card",
+    "kicker": "On the side: chicken tandoori",
+    "big": "156",
+    "big_color": "green",
+    "title": "112 g serving",
+    "body": "Grilled, no gravy. Chicken tikka: 173 (71 g)."
+   },
+   {
+    "kind": "card",
+    "kicker": "One vegetable samosa",
+    "big": "206",
+    "title": "68 g",
+    "body": "Before the main even arrives."
+   },
+   {
+    "cta": true,
+    "foot": "Sources: HealthXchange (SingHealth) with KK Women's and Children's Hospital dietitians. Malay foods page: nasi biryani with chicken 877 kcal (488 g). Indian noodles and rice page: mutton dum biryani 1142 kcal (859 g), vegetable samosa 206 kcal (68 g). Indian meat dishes page: chicken masala 860 kcal (455 g), chicken tandoori 156 kcal (112 g), chicken tikka 173 kcal (71 g)."
+   }
+  ]
+ }
+}
