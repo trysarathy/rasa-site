@@ -34,3 +34,14 @@ Buffer drafts made 2026-12-12 run (folder content/2026-12-13):
 - X: build-in-public 6b1d4228f30f22d706c6e717, duck rice fact 6b1d4228669944ad5fd35aa8
 - Inbox: both Drive folders empty this run, so formats came from the starting bank and slide 1 used app screenshots.
 - Note: 14 drafts from the 12-10 and 12-11 runs were still unapproved; nothing posted on 12-12. Panda Express's own page now shows Orange Chicken 560 (6.2 oz), different from the 490 used on 12-10/11; app number worth re-checking.
+| 2026-12-14 (drafts) | 01-boba-toppings-ranked-SG-US | Rank these: 4 boba toppings (slide 1 app shot, 335 matches source) | Mount Alvernia Hospital, What's in My Bubble Tea? (mtalvernia.sg, modified Feb 2022); HPB 335 via HealthXchange bubble tea article |
+| 2026-12-14 (drafts) | 02-hokkien-mee-vs-laksa-SG | This vs that: Hokkien mee vs laksa vs lor mee, fried rice (slide 1 app shot, labelled Rasa estimate) | HealthXchange Best and Worst Singapore Hawker Chinese Food: Hokkien Mee, Lor Mee and More, KKH dietitians |
+| 2026-12-14 (drafts) | 03-biryani-guess-SG | Guess the calories: chicken vs mutton dum biryani, masala vs tandoori, samosa (slide 1 app shot, 877 matches source) | HealthXchange Malay foods; Indian noodles and rice; Indian meat dishes pages, KKH dietitians |
+
+Buffer drafts made 2026-12-13 run (folder content/2026-12-14):
+- TikTok: boba 6b1e93a12efac0defc18652a, hokkien/laksa 6b1e93a24e5641fbccc0b56b, biryani 6b1e93a2bee0e9daaede73d1
+- YouTube Shorts: boba 6b1e93a3bee0e9daaede73d3, hokkien/laksa 6b1e93a34e5641fbccc0b5b2
+- X: build-in-public 6b1e93a4cc218f1d97a4ceae, laksa vs lor mee fact 6b1e93a474fb13340950c539
+- Inbox: both Drive folders empty again; formats from the starting bank.
+- Note: 21 earlier drafts (12-10, 12-11, 12-12 runs) still unapproved; nothing has posted since 12-11. Now 28 drafts in Buffer.
+- App data to check: app Laksa shows 696 and Lor mee 600, but HealthXchange (KKH) gives laksa lemak 591 and lor mee 383 per 540 g bowl. App "No pearls -110" vs Mount Alvernia's tapioca pearls 156. Not used on slides.
