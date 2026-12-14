@@ -45,3 +45,15 @@ Buffer drafts made 2026-12-13 run (folder content/2026-12-14):
 - Inbox: both Drive folders empty again; formats from the starting bank.
 - Note: 21 earlier drafts (12-10, 12-11, 12-12 runs) still unapproved; nothing has posted since 12-11. Now 28 drafts in Buffer.
 - App data to check: app Laksa shows 696 and Lor mee 600, but HealthXchange (KKH) gives laksa lemak 591 and lor mee 383 per 540 g bowl. App "No pearls -110" vs Mount Alvernia's tapioca pearls 156. Not used on slides.
+
+| 2026-12-15 (drafts) | 01-panda-three-swaps-US | This vs that: 3 Panda swaps, 840 kcal apart (slide 1 app shot, app chow mein 510 labelled Rasa estimate) | Panda Express Nutrition & Allergen Info, pandaexpress.com/nutritioninformation (checked 2026-12-14) |
+| 2026-12-15 (drafts) | 02-hawker-plates-ranked-SG | Rank these: white carrot cake, braised duck yam rice, roasted duck rice, nasi ayam penyet (slide 1 app shot, Rasa estimate) | HPB, Cut 100 Calories From Your Breakfast, Lunch and Dinner Every Day (HealthHub, reviewed 28 Oct 2025) |
+| 2026-12-15 (drafts) | 03-one-ask-saves-SG | One word saves X: no butter (kaya toast), no milk (fish soup bee hoon), plain rice (slide 1 app shot, cropped above the mods, Rasa estimate) | Same HPB HealthHub page |
+
+Buffer drafts made 2026-12-14 run (folder content/2026-12-15):
+- TikTok: panda 6b1fe684b61c0e45aefdf788, hawker ranked 6b1fe6848c536570682f3729, one ask 6b1fe685e708f23fdbd28f80
+- YouTube Shorts: panda 6b1fe686ceeb3547732b1db2, hawker ranked 6b1fe686b61c0e45aefdf8eb
+- X: build-in-public 6b1fe687e708f23fdbd28fd4, carrot cake fact 6b1fe687b61c0e45aefdf8fc
+- Inbox: both Drive folders empty again; formats from the starting bank ("Your order, decoded" still unused).
+- Note: 28 earlier drafts still unapproved; nothing has posted since 12-11. Now 35 drafts in Buffer.
+- App data to check: kaya toast "With butter +70" vs HPB about 180 for the butter; chow mein 510 says "Source: Panda Express published nutrition" but Panda's page now lists 520 (12 oz) and Orange Chicken 560 (app 490). Fried carrot cake 500 is one generic dish; HPB splits white 402 / black 556.
