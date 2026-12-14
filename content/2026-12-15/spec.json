@@ -1,0 +1,45 @@
+{
+ "01-panda-three-swaps-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/chow-mein-top.png", "kicker": "Panda Express", "title": "Same order. 840 calories apart.",
+    "foot": "App figure 510: Rasa estimate (older). Panda's page today: 520."},
+   {"kind": "card", "kicker": "Swap 1: the base", "big": "-340", "big_color": "green", "title": "Super Greens, not chow mein",
+    "body": "Chow mein: 520 (12 oz).\nSuper Greens: 180 (10 oz)."},
+   {"kind": "card", "kicker": "Swap 2: entrée", "big": "-350", "big_color": "green", "title": "String bean chicken, not orange chicken",
+    "body": "Orange Chicken: 560 (6.2 oz).\nString Bean Chicken Breast: 210 (5.6 oz)."},
+   {"kind": "card", "kicker": "Swap 3: entrée", "big": "-150", "big_color": "green", "title": "Broccoli beef, not honey walnut shrimp",
+    "body": "Honey Walnut Shrimp: 340 (4.4 oz).\nBroccoli Beef: 190 (6.3 oz)."},
+   {"kind": "card", "kicker": "Add it up", "big": "840", "title": "fewer calories, three swaps",
+    "body": "1,420 vs 580, using Panda's own listed servings."},
+   {"cta": true, "foot": "Sources: Panda Express Nutrition & Allergen Info, pandaexpress.com/nutritioninformation (checked 14 Dec 2026): Chow Mein 520 cal (12 oz), Super Greens 180 cal (10 oz), The Original Orange Chicken 560 cal (6.2 oz), String Bean Chicken Breast 210 cal (5.6 oz), Honey Walnut Shrimp 340 cal (4.4 oz), Broccoli Beef 190 cal (6.3 oz)."}
+  ]
+ },
+ "02-hawker-plates-ranked-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/carrot-cake.png", "kicker": "Hawker lunch", "title": "Rank these 4 hawker plates",
+    "foot": "App figure: Rasa estimate. Slides: Health Promotion Board."},
+   {"kind": "card", "kicker": "#4 Lightest", "big": "402", "big_color": "green", "title": "White carrot cake",
+    "body": "Black carrot cake: 556.\nSame stall, 154 apart."},
+   {"kind": "card", "kicker": "#3", "big": "540", "title": "Braised duck with yam rice",
+    "body": "Not the roasted one. Keep going."},
+   {"kind": "card", "kicker": "#2", "big": "714", "title": "Roasted duck rice",
+    "body": "174 more than the braised duck."},
+   {"kind": "card", "kicker": "#1 Heaviest", "big": "936", "title": "Nasi ayam penyet",
+    "body": "Indonesian fried chicken rice."},
+   {"cta": true, "foot": "Source: Health Promotion Board, Cut 100 Calories From Your Breakfast, Lunch and Dinner Every Day (HealthHub, reviewed 28 Oct 2025): white carrot cake 402, black carrot cake 556, braised duck with yam rice 540, roasted duck rice 714, nasi ayam penyet 936 kcal."}
+  ]
+ },
+ "03-one-ask-saves-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/kaya-toast-top.png", "kicker": "One ask at the kopitiam", "title": "No butter. 180 kcal gone.",
+    "foot": "App figure: Rasa estimate. Slides: Health Promotion Board."},
+   {"kind": "card", "kicker": "Kaya toast", "big": "-180", "big_color": "green", "title": "\"No butter\"",
+    "body": "The butter between the slices adds about 180 kcal."},
+   {"kind": "card", "kicker": "Fish soup bee hoon", "big": "326", "big_color": "green", "title": "\"No milk\"",
+    "body": "With evaporated milk and fried fish: 642."},
+   {"kind": "card", "kicker": "Chicken rice, nasi lemak, biryani", "big": "-120", "big_color": "green", "title": "\"Plain rice\"",
+    "body": "Plain rice instead of the flavoured rice."},
+   {"cta": true, "foot": "Source: Health Promotion Board, Cut 100 Calories From Your Breakfast, Lunch and Dinner Every Day (HealthHub, reviewed 28 Oct 2025): butter in kaya toast about 180 kcal; fish soup bee hoon with evaporated milk and deep-fried fish 642, without milk 326; plain instead of flavoured rice saves 120 kcal."}
+  ]
+ }
+}

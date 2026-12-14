@@ -1,0 +1,5 @@
+[
+ {"query": "chow mein", "dish": "Chow mein (takeout side)", "mods": [], "out": "assets/app/chow-mein.png"},
+ {"query": "carrot", "dish": "Fried carrot cake", "mods": [], "out": "assets/app/carrot-cake.png"},
+ {"query": "kaya", "dish": "Kaya toast set", "mods": [], "out": "assets/app/kaya-toast.png"}
+]
