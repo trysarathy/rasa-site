@@ -1,0 +1,4 @@
+[
+ {"query": "kung pao", "dish": "Kung pao chicken", "mods": [], "out": "assets/app/kung-pao.png"},
+ {"query": "butter chicken", "dish": "Butter chicken", "mods": [], "out": "assets/app/butter-chicken.png"}
+]

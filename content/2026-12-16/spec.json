@@ -1,0 +1,45 @@
+{
+ "01-kung-pao-decoded-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/kung-pao.png", "kicker": "P.F. Chang's", "title": "Your Kung Pao order, decoded",
+    "foot": "App figure 700: Rasa estimate. Slides: P.F. Chang's own numbers."},
+   {"kind": "card", "kicker": "1. The entrée", "big": "1,040", "title": "Kung Pao Chicken, full portion",
+    "body": "Lunch portion: 590."},
+   {"kind": "card", "kicker": "2. The rice", "big": "500", "title": "Fried rice side",
+    "body": "White rice with the entrée (8 oz): 290."},
+   {"kind": "card", "kicker": "3. The starter", "big": "700", "title": "2 pork egg rolls",
+    "body": "3 steamed shrimp dumplings: 180."},
+   {"kind": "card", "kicker": "Add it up", "big": "-1,180", "big_color": "green", "title": "Same restaurant, same dish",
+    "body": "2,240 vs 1,060, using P.F. Chang's listed servings."},
+   {"cta": true, "foot": "Source: P.F. Chang's Menu Nutritionals, pfchangs.com/nutrition/menu-nutritionals (revised Oct 2025, checked 15 Dec 2026): Kung Pao Chicken 1,040 cal (traditional), 590 (lunch); Fried Rice side 500; White Rice 8 oz 290; Pork Egg Rolls (2) 700; Shrimp Dumplings steamed (3) 180."}
+  ]
+ },
+ "02-malay-stall-ranked-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/nasilemak-default.png", "kicker": "Malay stall", "title": "Rank these 4 Malay stall dishes",
+    "foot": "App plate (with sides): Rasa figure. Slides: HealthXchange (KKH)."},
+   {"kind": "card", "kicker": "#4 Lightest", "big": "208", "big_color": "green", "title": "Beef rendang",
+    "body": "93 g, a side. Pair it with plain rice."},
+   {"kind": "card", "kicker": "#3", "big": "494", "title": "Nasi lemak",
+    "body": "Plain plate, 210 g, before the extra sides."},
+   {"kind": "card", "kicker": "#2", "big": "742", "title": "Nasi goreng",
+    "body": "377 g plate."},
+   {"kind": "card", "kicker": "#1 Heaviest", "big": "877", "title": "Nasi biryani with chicken",
+    "body": "488 g plate."},
+   {"cta": true, "foot": "Sources: HealthXchange (SingHealth), Best and Worst Singapore Hawker Malay Foods: Biryani, Rendang, Lemak Cili Padi, and Malay Breakfast Foods: Nasi Lemak, Mee Siam, Soto (data with KK Women's and Children's Hospital dietitians): beef rendang 93 g 208 kcal, nasi lemak 210 g 494, nasi goreng 377 g 742, nasi biryani with chicken 488 g 877."}
+  ]
+ },
+ "03-curry-vs-tandoori-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/butter-chicken.png", "kicker": "Indian stall", "title": "Curry or tandoori? 704 kcal apart.",
+    "foot": "App figure: Rasa estimate. Slides: HealthXchange (KKH)."},
+   {"kind": "card", "kicker": "Chicken masala", "big": "860", "title": "A 455 g serving",
+    "body": "HealthXchange suggests sharing it among four."},
+   {"kind": "card", "kicker": "Chicken tandoori", "big": "156", "big_color": "green", "title": "A 112 g serving",
+    "body": "Chicken tikka: 173 (71 g)."},
+   {"kind": "card", "kicker": "Or try", "big": "128", "big_color": "green", "title": "Fish tikka",
+    "body": "99 g. Pair grills with chapati or plain rice and vegetables."},
+   {"cta": true, "foot": "Source: HealthXchange (SingHealth), Best and Worst Singapore Hawker Indian Meat Dishes: Chicken Masala, Mutton Curry (data with KK Women's and Children's Hospital dietitians): chicken masala 455 g 860 kcal, chicken tandoori 112 g 156, chicken tikka 71 g 173, fish tikka 99 g 128."}
+  ]
+ }
+}
