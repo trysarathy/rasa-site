@@ -57,3 +57,15 @@ Buffer drafts made 2026-12-14 run (folder content/2026-12-15):
 - Inbox: both Drive folders empty again; formats from the starting bank ("Your order, decoded" still unused).
 - Note: 28 earlier drafts still unapproved; nothing has posted since 12-11. Now 35 drafts in Buffer.
 - App data to check: kaya toast "With butter +70" vs HPB about 180 for the butter; chow mein 510 says "Source: Panda Express published nutrition" but Panda's page now lists 520 (12 oz) and Orange Chicken 560 (app 490). Fried carrot cake 500 is one generic dish; HPB splits white 402 / black 556.
+
+| 2026-12-16 (drafts) | 01-kung-pao-decoded-US | Your order, decoded: P.F. Chang's Kung Pao + sides, 2,240 vs 1,060 (slide 1 app shot, app 700 labelled Rasa estimate) | P.F. Chang's Menu Nutritionals, pfchangs.com/nutrition/menu-nutritionals (revised Oct 2025, opened 2026-12-15) |
+| 2026-12-16 (drafts) | 02-malay-stall-ranked-SG | Rank these: beef rendang 208, nasi lemak 494, nasi goreng 742, nasi biryani 877 (slide 1 app shot of nasi lemak, Rasa figure) | HealthXchange Best and Worst Singapore Hawker Malay Foods (Biryani, Rendang, Lemak Cili Padi) + Malay Breakfast Foods (Nasi Lemak, Mee Siam, Soto), KKH dietitians |
+| 2026-12-16 (drafts) | 03-curry-vs-tandoori-SG | This vs that: chicken masala 860 (455 g) vs tandoori 156 (112 g), tikka 173, fish tikka 128 (slide 1 app shot of butter chicken, Rasa estimate) | HealthXchange Best and Worst Singapore Hawker Indian Meat Dishes: Chicken Masala, Mutton Curry, KKH dietitians |
+
+Buffer drafts made 2026-12-15 run (folder content/2026-12-16):
+- TikTok: kung pao 6b21369c9bfeeb7aabaf1082, malay ranked 6b21369cb7759daa2b41b113, curry vs tandoori 6b21369dca9abb0f9ab7fbef
+- YouTube Shorts: kung pao 6b21369db7759daa2b41b11d, malay ranked 6b21369eca9abb0f9ab7fbf3
+- X: build-in-public 6b21369eaa2253115b70d5d8, Kung Pao fact 6b21369fe1a1ca8c1a9260c7
+- Inbox: both Drive folders empty again; formats from the starting bank ("Your order, decoded" now used once).
+- Note: 35 earlier drafts still unapproved; nothing has posted since 12-11. Now 42 drafts in Buffer.
+- App data to check: app nasi lemak plate (with chicken wing) defaults to 884 with no mods selected in the screenshot vs HealthXchange plain 210 g plate 494; app Kung pao chicken 700 and Butter chicken 490 show "Estimate" in the app.
