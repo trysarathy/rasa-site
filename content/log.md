@@ -69,3 +69,15 @@ Buffer drafts made 2026-12-15 run (folder content/2026-12-16):
 - Inbox: both Drive folders empty again; formats from the starting bank ("Your order, decoded" now used once).
 - Note: 35 earlier drafts still unapproved; nothing has posted since 12-11. Now 42 drafts in Buffer.
 - App data to check: app nasi lemak plate (with chicken wing) defaults to 884 with no mods selected in the screenshot vs HealthXchange plain 210 g plate 494; app Kung pao chicken 700 and Butter chicken 490 show "Estimate" in the app.
+
+| 2026-12-17 (drafts) | 01-jinya-ramen-guess-US | Guess the calories: JINYA Tonkotsu Original 2010 1,320, Cha Cha Cha 1,690, JINYA Chicken 740, thick noodle +390 (slide 1 app shot of tonkotsu ramen 850, Rasa estimate) | JINYA Ramen Bar Nutritional Information, jinyaramenbar.com (modified Sep 2023, opened 2026-12-16) |
+| 2026-12-17 (drafts) | 02-toast-box-drinks-ranked-SG | Rank these: Toast Box hot 10 oz teh O 77, kopi O 113, kopi C 202 (kopi 185), Milo 247 (slide 1 app shot of kopi, siew dai/ga dai labelled Rasa estimate) | Toast Box Nutrition Information PDF (NIP Dec 2023), toastbox.com.sg |
+| 2026-12-17 (drafts) | 03-milo-vs-dino-SG | This vs that: iced Milo 238 (190 ml) vs Milo dinosaur 320 (210 ml), hot Milo 247 (slide 1 app shot of Milo dinosaur 380, Rasa estimate) | Same Toast Box PDF |
+
+Buffer drafts made 2026-12-16 run (folder content/2026-12-17):
+- TikTok: ramen 6b22889b9fe6e1b32a876239, toast box ranked 6b22889b46ff0d12fad63a11, milo vs dino 6b22889ce07f82e05c47ae35
+- YouTube Shorts: ramen 6b22889c54d3de51f5316f93, toast box ranked 6b22889c54d3de51f53170ab
+- X: build-in-public 6b22889d7d3720de8c27c9e6, Toast Box kopi C fact 6b22889d7d3720de8c27c9e7
+- Inbox: both Drive folders empty again; formats from the starting bank (Guess, Rank, This vs that).
+- Note: 42 earlier drafts still unapproved; nothing has posted since 12-11. Now 49 drafts in Buffer.
+- App data to check: app Milo dinosaur 380 vs Toast Box 320 (210 ml); app Tonkotsu ramen 850 vs JINYA bowls 990 to 1,320. Ya Kun's NIP PDF (app.yakun.com) lists drinks per 100 ml by sugar level, no volumes; MOH Malaysia BeSS calorie list has cendol 278 / ice kacang 250 / apam balik 280 for a dessert set if desserts get added to the app.

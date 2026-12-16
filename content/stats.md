@@ -1,6 +1,6 @@
 # Post stats
 
-Buffer metrics refreshed 2026-12-15 evening run (TikTok metrics as of 2026-12-15 01:46 UTC, YouTube 2026-12-14 14:57 UTC, X 2026-12-15 00:56 UTC). Earlier rows were updated with the newer numbers.
+Buffer metrics refreshed 2026-12-16 evening run (TikTok metrics as of 2026-12-16 00:47 UTC, YouTube 2026-12-15 17:32 UTC, X 2026-12-15 23:56 UTC). All numbers unchanged from the 12-15 run.
 
 | date | set | format | TikTok views | avg watch (s) | YouTube views | X impressions |
 |---|---|---|---|---|---|---|
@@ -12,6 +12,7 @@ Buffer metrics refreshed 2026-12-15 evening run (TikTok metrics as of 2026-12-15
 | 2026-12-13 | (nothing posted: 21 drafts waiting for approval) | | | | | |
 | 2026-12-14 | (nothing posted: 28 drafts waiting for approval) | | | | | |
 | 2026-12-15 | (nothing posted: 35 drafts waiting for approval) | | | | | |
+| 2026-12-16 | (nothing posted: 42 drafts waiting for approval) | | | | | |
 
 Best average watch time so far: bubble tea (2.79 s; it read 3.04 s on 12-12, so no post is over 3 s yet). Worst: Panda Express (1.65 s).
 No app-screenshot slide-1 set has been posted yet, so the new format is still untested.
