@@ -1,0 +1,126 @@
+{
+ "01-jinya-ramen-guess-US": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/tonkotsu-ramen.png",
+    "kicker": "JINYA Ramen Bar",
+    "title": "Guess this ramen bowl's calories",
+    "foot": "App figure 850: Rasa estimate. Slides: JINYA's own numbers."
+   },
+   {
+    "kind": "card",
+    "kicker": "The answer",
+    "big": "1,320",
+    "title": "Tonkotsu Original 2010",
+    "body": "One bowl at JINYA Ramen Bar."
+   },
+   {
+    "kind": "card",
+    "kicker": "Heaviest bowl",
+    "big": "1,690",
+    "title": "Cha Cha Cha",
+    "body": "Tonkotsu Black: 990."
+   },
+   {
+    "kind": "card",
+    "kicker": "Lighter bowl",
+    "big": "740",
+    "big_color": "green",
+    "title": "JINYA Chicken ramen",
+    "body": "950 less than Cha Cha Cha."
+   },
+   {
+    "kind": "card",
+    "kicker": "The add-ons",
+    "big": "+390",
+    "title": "Extra thick noodles",
+    "body": "Seasoned egg: +80. Pork chashu: +160."
+   },
+   {
+    "cta": true,
+    "foot": "Source: JINYA Ramen Bar Nutritional Information, jinyaramenbar.com (page modified Sep 2023, checked 16 Dec 2026): Tonkotsu Original 2010 1,320 kcal; Cha Cha Cha 1,690; Tonkotsu Black 990; JINYA Chicken 740; thick noodle 390; seasoned egg 80; pork chashu 160. Values may vary by location."
+   }
+  ]
+ },
+ "02-toast-box-drinks-ranked-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/kopi-default.png",
+    "kicker": "Toast Box",
+    "title": "Rank these 4 Toast Box drinks",
+    "foot": "App: HPB kopi; siew dai/ga dai = Rasa estimate. Slides: Toast Box."
+   },
+   {
+    "kind": "card",
+    "kicker": "#4 Lightest",
+    "big": "77",
+    "big_color": "green",
+    "title": "Teh O",
+    "body": "Hot, 10 oz (263 ml)."
+   },
+   {
+    "kind": "card",
+    "kicker": "#3",
+    "big": "113",
+    "title": "Kopi O",
+    "body": "Hot, 10 oz (263 ml)."
+   },
+   {
+    "kind": "card",
+    "kicker": "#2",
+    "big": "202",
+    "title": "Kopi C",
+    "body": "More than plain kopi (185)."
+   },
+   {
+    "kind": "card",
+    "kicker": "#1 Heaviest",
+    "big": "247",
+    "title": "Milo",
+    "body": "Hot, 10 oz (267 ml)."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Toast Box Nutrition Information (NIP, Dec 2023), toastbox.com.sg, checked 16 Dec 2026. Hot 10 oz: Teh O 77 kcal (263 ml), Kopi O 113 (263 ml), Kopi 185 (267 ml), Kopi C 202 (270 ml), Milo 247 (267 ml)."
+   }
+  ]
+ },
+ "03-milo-vs-dino-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/milo-dino.png",
+    "kicker": "Toast Box",
+    "title": "Milo or Milo dinosaur? 82 kcal apart.",
+    "foot": "App figure 380: Rasa estimate. Slides: Toast Box's own numbers."
+   },
+   {
+    "kind": "card",
+    "kicker": "Iced Milo",
+    "big": "238",
+    "big_color": "green",
+    "title": "A 190 ml glass"
+   },
+   {
+    "kind": "card",
+    "kicker": "Milo dinosaur",
+    "big": "320",
+    "title": "A 210 ml glass",
+    "body": "82 more, for 20 ml more drink."
+   },
+   {
+    "kind": "card",
+    "kicker": "Hot Milo",
+    "big": "247",
+    "title": "A 10 oz cup (267 ml)",
+    "body": "A bigger cup, still 73 less than the dino."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Toast Box Nutrition Information (NIP, Dec 2023), toastbox.com.sg, checked 16 Dec 2026: Milo (cold) 238 kcal, 190 ml; Milo Dinosaur (cold) 320 kcal, 210 ml; Milo (hot, 10 oz) 247 kcal, 267 ml."
+   }
+  ]
+ }
+}
