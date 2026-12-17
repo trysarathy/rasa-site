@@ -81,3 +81,16 @@ Buffer drafts made 2026-12-16 run (folder content/2026-12-17):
 - Inbox: both Drive folders empty again; formats from the starting bank (Guess, Rank, This vs that).
 - Note: 42 earlier drafts still unapproved; nothing has posted since 12-11. Now 49 drafts in Buffer.
 - App data to check: app Milo dinosaur 380 vs Toast Box 320 (210 ml); app Tonkotsu ramen 850 vs JINYA bowls 990 to 1,320. Ya Kun's NIP PDF (app.yakun.com) lists drinks per 100 ml by sugar level, no volumes; MOH Malaysia BeSS calorie list has cendol 278 / ice kacang 250 / apam balik 280 for a dessert set if desserts get added to the app.
+
+| 2026-12-18 (drafts) | 01-bonchon-order-decoded-US | Your order, decoded: Bonchon 8 Soy Garlic wings 680 + House Fried Rice 1,168 = 1,848 vs bibimbap + soy garlic chicken 919 (slide 1 app shot of Korean fried chicken 750, Rasa estimate) | Bonchon Nutrition Facts PDF (July 2026), us.bonchon.com/downloads/nutritional-information, opened 2026-12-17 |
+| 2026-12-18 (drafts) | 02-nasi-lemak-guess-SG | Guess the calories: nasi lemak + fried chicken 729 (350 g), plain 389 (230 g), + rendang 554, + fried egg 479, + sambal sotong 434 (slide 1 app shot of nasi lemak 884; order changes Rasa estimate) | Ministry of Health Malaysia, Nutrition Division, BeSS calorie list PDF, hq.moh.gov.my, opened 2026-12-17 |
+| 2026-12-18 (drafts) | 03-prata-vs-thosai-SG | This vs that: roti canai 300 (95 g; 60 g prata 165) vs tosai 148 (80 g), idli 100 (75 g), tosai masala 397 (225 g) (slide 1 app shot of roti prata plain 210, Rasa estimate) | Same MOH Malaysia BeSS list |
+
+Buffer drafts made 2026-12-17 run (folder content/2026-12-18):
+- TikTok: bonchon 6b23dadbe998247268223047, nasi lemak 6b23dadb2e1d1485994993bc, prata/thosai 6b23dadce2b8af1fb08fc5da
+- YouTube Shorts: bonchon 6b23dadc2e1d1485994993be, nasi lemak 6b23dadc1628344e2678de9b
+- X: none (X channel is Clearline only; Rasa no longer posts on X).
+- Inbox: both Drive folders empty again; formats from the starting bank (Your order decoded, Guess, This vs that).
+- Note: nothing has posted since 12-11. Buffer now holds 46 drafts (24 TikTok, 16 YouTube, 6 X), nothing scheduled.
+- Source notes: Bonchon PDF has internal oddities (24 Spicy wings 2,560 but 30 wings 2,400; Soy Garlic 4 drumsticks 1,007 but 5 drumsticks 806), so only the 8-wing rows (80 and 85 kcal a wing, consistent with the 16- and 20-wing rows) were used. BeSS is a 2018 compiled list with mixed references; its murtabak rows disagree with each other, avoid them.
+- App data to check: app roti prata 210 vs BeSS roti canai 300 (95 g) / prata 165 (60 g); app Korean fried chicken 750 (6 pieces) is marked Estimate.
