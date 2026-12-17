@@ -1,0 +1,126 @@
+{
+ "01-bonchon-order-decoded-US": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/korean-fried-chicken.png",
+    "kicker": "Bonchon",
+    "title": "Wings plus fried rice: 1,848 kcal",
+    "foot": "App figure 750: Rasa estimate. Slides: Bonchon's own numbers."
+   },
+   {
+    "kind": "card",
+    "kicker": "The wings",
+    "big": "680",
+    "title": "8 Soy Garlic wings (small)",
+    "body": "Same 8 wings in Spicy: 640."
+   },
+   {
+    "kind": "card",
+    "kicker": "The side",
+    "big": "+1,168",
+    "title": "House Fried Rice",
+    "body": "The side has more than the wings."
+   },
+   {
+    "kind": "card",
+    "kicker": "The order",
+    "big": "1,848",
+    "title": "Wings + fried rice"
+   },
+   {
+    "kind": "card",
+    "kicker": "The swap",
+    "big": "919",
+    "big_color": "green",
+    "title": "Bibimbap with Soy Garlic chicken",
+    "body": "929 less. Still soy garlic."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Bonchon Nutrition Facts (PDF, July 2026), us.bonchon.com/downloads/nutritional-information, checked 17 Dec 2026: Small Wings Soy Garlic, 8 pcs, 680 kcal; Small Wings Spicy, 8 pcs, 640; House Fried Rice, 21.5 oz, 1,168; Bibimbap + Soy Garlic Chicken, 26.4 oz, 919. 680 + 1,168 = 1,848."
+   }
+  ]
+ },
+ "02-nasi-lemak-guess-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/nasilemak-default.png",
+    "kicker": "Nasi lemak",
+    "title": "Guess: nasi lemak with fried chicken",
+    "foot": "App 884; order changes = Rasa estimate. Slides: Malaysia MOH."
+   },
+   {
+    "kind": "card",
+    "kicker": "The answer",
+    "big": "729",
+    "title": "Nasi lemak + fried chicken",
+    "body": "One 350 g set."
+   },
+   {
+    "kind": "card",
+    "kicker": "Just the plate",
+    "big": "389",
+    "big_color": "green",
+    "title": "Plain nasi lemak",
+    "body": "230 g, two scoops of rice. 340 less."
+   },
+   {
+    "kind": "card",
+    "kicker": "Other add-ons",
+    "big": "554",
+    "title": "With chicken or beef rendang",
+    "body": "With a fried egg: 479.\nWith sambal sotong: 434."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Ministry of Health Malaysia, Nutrition Division, BeSS calorie list (Senarai Kalori Bagi Makanan dan Minuman), hq.moh.gov.my, checked 17 Dec 2026: nasi lemak 230 g 389 kcal; + fried chicken 350 g 729; + rendang 290 g 554; + fried egg 276 g 479; + sambal sotong 250 g 434. Portions vary by stall."
+   }
+  ]
+ },
+ "03-prata-vs-thosai-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/prata-plain.png",
+    "kicker": "Mamak breakfast",
+    "title": "Prata or thosai? Half the calories.",
+    "foot": "App figure 210: Rasa estimate. Slides: Malaysia MOH calorie list."
+   },
+   {
+    "kind": "card",
+    "kicker": "Roti canai / prata",
+    "big": "300",
+    "title": "One piece, 95 g",
+    "body": "A smaller 60 g prata: 165."
+   },
+   {
+    "kind": "card",
+    "kicker": "Thosai",
+    "big": "148",
+    "big_color": "green",
+    "title": "One piece, 80 g",
+    "body": "About half the 95 g prata."
+   },
+   {
+    "kind": "card",
+    "kicker": "Idli",
+    "big": "100",
+    "big_color": "green",
+    "title": "One piece, 75 g"
+   },
+   {
+    "kind": "card",
+    "kicker": "Thosai masala",
+    "big": "397",
+    "title": "One piece, 225 g",
+    "body": "Filled with spiced potato."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Ministry of Health Malaysia, Nutrition Division, BeSS calorie list (Senarai Kalori Bagi Makanan dan Minuman), hq.moh.gov.my, checked 17 Dec 2026: roti canai 95 g 300 kcal; roti prata 60 g 165; tosai 80 g 148; idli 75 g 100; tosai masala 225 g 397. Portions vary by stall."
+   }
+  ]
+ }
+}
