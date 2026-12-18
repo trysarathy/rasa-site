@@ -1,0 +1,3 @@
+[{"query": "pad thai", "dish": "Pad thai", "mods": [], "out": "assets/app/pad-thai.png"},
+ {"query": "lor mee", "dish": "Lor mee", "mods": [], "out": "assets/app/lor-mee.png"},
+ {"query": "samosa", "dish": "Samosa", "mods": [], "out": "assets/app/samosa.png"}]

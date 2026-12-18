@@ -1,0 +1,25 @@
+{
+ "01-noodles-pad-thai-decoded-US": {"slides": [
+  {"kind": "shot", "image": "assets/app/pad-thai.png", "kicker": "Noodles & Company", "title": "Pad thai order: 1,520 kcal", "foot": "App figure 650: Rasa estimate. Slides: Noodles & Company."},
+  {"kind": "card", "kicker": "The noodles", "big": "1,040", "title": "Pad Thai, regular", "body": "Before any protein."},
+  {"kind": "card", "kicker": "The add-ons", "big": "+480", "title": "Grilled chicken 150\nPotstickers 330"},
+  {"kind": "card", "kicker": "The order", "big": "1,520", "title": "Pad thai + chicken + potstickers"},
+  {"kind": "card", "kicker": "The swap", "big": "670", "big_color": "green", "title": "Small pad thai + grilled chicken", "body": "Skip the potstickers: 850 less. Still pad thai."},
+  {"cta": true, "foot": "Source: Noodles & Company nutrition information (NTR.0326 PDF, noodles.com), checked 18 Dec 2026: Pad Thai 1,040 cal regular / 520 small; Grilled Chicken add-on 150; Potstickers 330. 1,040 + 150 + 330 = 1,520; 520 + 150 = 670."}
+ ]},
+ "02-fried-rice-vs-lor-mee-SG": {"slides": [
+  {"kind": "shot", "image": "assets/app/lor-mee.png", "kicker": "Hawker noodles", "title": "Fried rice vs lor mee: 524 apart", "foot": "App figure 600: Rasa estimate. Slides: KKH dietitians via HealthXchange."},
+  {"kind": "card", "kicker": "Plate 1", "big": "907", "title": "Fried rice", "body": "One 428 g plate. Nearly half a day's energy."},
+  {"kind": "card", "kicker": "Plate 2", "big": "383", "big_color": "green", "title": "Lor mee", "body": "One 540 g bowl. Bigger bowl, 524 fewer kcal."},
+  {"kind": "card", "kicker": "The catch", "title": "Lor mee is high in sodium", "body": "The dietitians' tip: don't drink all the gravy."},
+  {"cta": true, "foot": "Source: HealthXchange (SingHealth), Best and Worst Singapore Hawker Chinese Food: Hokkien Mee, Lor Mee and More, data from KK Women's and Children's Hospital Dept of Nutrition and Dietetics, checked 18 Dec 2026: fried rice 907 kcal (428 g); lor mee 383 kcal (540 g). 907 - 383 = 524."}
+ ]},
+ "03-fried-snacks-ranked-SG": {"slides": [
+  {"kind": "shot", "image": "assets/app/samosa.png", "kicker": "Tea-time snacks", "title": "Rank 5 fried snacks, per piece", "foot": "App 260 = a big restaurant samosa: Rasa estimate. Slides: Malaysia MOH."},
+  {"kind": "card", "kicker": "Lightest", "big": "70", "big_color": "green", "title": "Fried spring roll", "body": "One small piece, 22 g."},
+  {"kind": "card", "kicker": "Next", "title": "Masala vadai 78\nSamosa 82", "body": "A 30 g vadai and a 40 g samosa."},
+  {"kind": "card", "kicker": "Heaviest", "big": "130", "title": "Curry puff", "body": "Same 40 g as the samosa.\nPotato bhajia: 131 (67 g)."},
+  {"kind": "card", "kicker": "The real lesson", "title": "Size beats type", "body": "A 40 g samosa is 82. A big restaurant one can be far more. Log the size you got."},
+  {"cta": true, "foot": "Source: Ministry of Health Malaysia, Nutrition Division, BeSS calorie list (BeSS Bank Calorie PDF), hq.moh.gov.my, checked 18 Dec 2026, per piece: fried spring roll 22 g 70 kcal; masala vadai 30 g 78; samosa 40 g 82; curry puff 40 g 130; bhajia with potato 67 g 131. Sizes vary by stall."}
+ ]}
+}
