@@ -94,3 +94,16 @@ Buffer drafts made 2026-12-17 run (folder content/2026-12-18):
 - Note: nothing has posted since 12-11. Buffer now holds 46 drafts (24 TikTok, 16 YouTube, 6 X), nothing scheduled.
 - Source notes: Bonchon PDF has internal oddities (24 Spicy wings 2,560 but 30 wings 2,400; Soy Garlic 4 drumsticks 1,007 but 5 drumsticks 806), so only the 8-wing rows (80 and 85 kcal a wing, consistent with the 16- and 20-wing rows) were used. BeSS is a 2018 compiled list with mixed references; its murtabak rows disagree with each other, avoid them.
 - App data to check: app roti prata 210 vs BeSS roti canai 300 (95 g) / prata 165 (60 g); app Korean fried chicken 750 (6 pieces) is marked Estimate.
+
+| 2026-12-19 (drafts) | 01-noodles-pad-thai-decoded-US | Your order, decoded: Noodles & Company Pad Thai regular 1,040 + grilled chicken 150 + potstickers 330 = 1,520 vs small Pad Thai 520 + chicken 150 = 670 (slide 1 app shot of pad thai 650, Rasa estimate) | Noodles & Company nutrition information PDF (NTR.0326), noodles.com/sites/default/files/2026-03/NTR_0326_r3.pdf, opened 2026-12-18 |
+| 2026-12-19 (drafts) | 02-fried-rice-vs-lor-mee-SG | This vs that: fried rice 907 (428 g) vs lor mee 383 (540 g), 524 apart; tip: don't drink all the gravy (slide 1 app shot of lor mee 600, Rasa estimate) | HealthXchange Best and Worst Singapore Hawker Chinese Food: Hokkien Mee, Lor Mee and More, KKH dietitians, opened 2026-12-18 |
+| 2026-12-19 (drafts) | 03-fried-snacks-ranked-SG | Rank these: fried spring roll 70 (22 g), masala vadai 78 (30 g), samosa 82 (40 g), curry puff 130 (40 g), potato bhajia 131 (67 g) (slide 1 app shot of samosa 260, Rasa estimate) | MOH Malaysia BeSS Bank Calorie PDF, hq.moh.gov.my, opened 2026-12-18 |
+
+Buffer drafts made 2026-12-18 run (folder content/2026-12-19):
+- TikTok: pad thai 6b252b1a18f908a548d3797e, fried rice vs lor mee 6b252b1b860507697de8244f, fried snacks 6b252b1b18f908a548d379ff
+- YouTube Shorts: pad thai 6b252b1b860507697de82451, fried rice vs lor mee 6b252b1c170ef80f0f216756
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (Your order decoded, This vs that, Rank these).
+- Note: nothing has posted since 12-11. Buffer now holds about 51 drafts, nothing scheduled.
+- Source notes: Noodles & Company menu prints two numbers per bowl; the NTR.0326 nutrition PDF labels them REG / SM. Protein add-on figures used are the main-menu ones (not the smaller Duos portions).
+- App data to check: app samosa 260 vs BeSS 40 g samosa 82 (app likely a large restaurant samosa; consider a size chip); app lor mee 600 vs HealthXchange 383 (540 g); app pad thai 650 vs Noodles & Company regular 1,040 / small 520. All three show "Estimate" in the app.
