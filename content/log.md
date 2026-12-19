@@ -107,3 +107,16 @@ Buffer drafts made 2026-12-18 run (folder content/2026-12-19):
 - Note: nothing has posted since 12-11. Buffer now holds about 51 drafts, nothing scheduled.
 - Source notes: Noodles & Company menu prints two numbers per bowl; the NTR.0326 nutrition PDF labels them REG / SM. Protein add-on figures used are the main-menu ones (not the smaller Duos portions).
 - App data to check: app samosa 260 vs BeSS 40 g samosa 82 (app likely a large restaurant samosa; consider a size chip); app lor mee 600 vs HealthXchange 383 (540 g); app pad thai 650 vs Noodles & Company regular 1,040 / small 520. All three show "Estimate" in the app.
+
+| 2026-12-20 (drafts) | 01-benihana-hibachi-decoded-US | Your order, decoded: Benihana hibachi chicken 280 (7 oz) + hibachi chicken rice 560 (9.03 oz) + 2 oz Yum Yum 340 = 1,180 vs chicken + steamed rice 300 (6 oz) + 2 oz ginger sauce 20 = 600 (slide 1 app shot of takeout fried rice 520, Rasa estimate) | Benihana Nutritional Information - U.S., January 2025 PDF, benihana.com/wp-content/uploads/2025/02/c114d5a3-benihana-food-nutritional-info-1.2025_d.pdf, opened 2026-12-19 |
+| 2026-12-20 (drafts) | 02-ckt-vs-ban-mian-SG | This vs that: char kway teow 744 (384 g, 38 g fat) vs ban mian 475 (528 g), 269 apart; dietitians' ban mian tips (slide 1 app shot of char kway teow 744, matches source) | HealthXchange Best and Worst Singapore Hawker Chinese Food: Dim Sum, Char Kway Teow and More, KKH dietitians, opened 2026-12-19 |
+| 2026-12-20 (drafts) | 03-malay-stall-guess-SG | Guess the calories: mee goreng 500 (309 g), ayam goreng 141 (80 g), mutton satay 31 per stick (11 g meat), ayam masak lemak cili padi 342 (293 g) (slide 1 app shot of mee goreng mamak 500, matches source) | HealthXchange Best and Worst Singapore Hawker Malay Foods: Biryani, Rendang, Lemak Cili Padi and More, KKH dietitians, opened 2026-12-19 |
+
+Buffer drafts made 2026-12-19 run (folder content/2026-12-20):
+- TikTok: benihana 6b267cadb69b913abbc7671f, ckt vs ban mian 6b267caeb69b913abbc76721, malay guess 6b267caea35e6e409dc4593b
+- YouTube Shorts: benihana 6b267caf26775268ff4faabd, ckt vs ban mian 6b267caf4d1fecd24aae7f25
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (Your order decoded, This vs that, Guess the calories).
+- Note: nothing has posted since 12-11. Buffer now holds about 56 drafts, nothing scheduled.
+- Source notes: Roll Play Grill (US Vietnamese chain) nutrition PDF 4.27.26 was checked for a pho vs banh mi set but dropped: only Beef Brisket Pho 552 sits on the same row as its name; the other values are scrambled in the PDF text. Benihana steamed rice (6 oz) and chicken rice (9.03 oz) are different portion sizes; the slide says so.
+- App data to check: app "Fried rice (takeout side)" 520 shows "Source: Panda Express published nutrition"; app char kway teow 744 and mee goreng mamak 500 match KKH.
