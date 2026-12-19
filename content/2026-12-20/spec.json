@@ -1,0 +1,25 @@
+{
+ "01-benihana-hibachi-decoded-US": {"slides": [
+  {"kind": "shot", "image": "assets/app/fried-rice-takeout.png", "kicker": "Benihana", "title": "Hibachi dinner: 1,180 kcal", "foot": "App figure 520: Rasa estimate. Slides: Benihana US nutrition info."},
+  {"kind": "card", "kicker": "The chicken", "big": "280", "title": "Hibachi chicken", "body": "7 oz. The lightest part of the order."},
+  {"kind": "card", "kicker": "The rice", "big": "560", "title": "Hibachi chicken rice", "body": "9 oz of fried rice."},
+  {"kind": "card", "kicker": "The sauce", "big": "+340", "title": "Yum Yum sauce, 2 oz", "body": "170 per ounce. Ginger sauce is 10."},
+  {"kind": "card", "kicker": "The swap", "big": "600", "big_color": "green", "title": "Chicken + steamed rice + ginger sauce", "body": "280 + 300 (6 oz rice) + 20.\nSame chicken. 580 less."},
+  {"cta": true, "foot": "Source: Benihana Nutritional Information - U.S. (January 2025 PDF, benihana.com), checked 19 Dec 2026: Hibachi Chicken 7 oz 280; Hibachi Chicken Rice 9.03 oz 560; Steamed Rice 6 oz 300; Yum Yum Sauce 1 oz 170; Ginger Sauce 1 oz 10. 280 + 560 + 340 = 1,180; 280 + 300 + 20 = 600."}
+ ]},
+ "02-ckt-vs-ban-mian-SG": {"slides": [
+  {"kind": "shot", "image": "assets/app/char-kway-teow.png", "kicker": "Hawker noodles", "title": "Char kway teow vs ban mian", "foot": "Slides: KKH dietitians via HealthXchange."},
+  {"kind": "card", "kicker": "Plate 1", "big": "744", "title": "Char kway teow", "body": "One 384 g plate. 38 g fat."},
+  {"kind": "card", "kicker": "Plate 2", "big": "475", "big_color": "green", "title": "Ban mian", "body": "One 528 g bowl. Bigger bowl, 269 fewer kcal."},
+  {"kind": "card", "kicker": "Make it lighter", "title": "Ban mian, your way", "body": "More vegetables. Skip the fried shallots and ikan bilis. Sliced fish instead of minced pork. Leave some soup."},
+  {"cta": true, "foot": "Source: HealthXchange (SingHealth), Best and Worst Singapore Hawker Chinese Food: Dim Sum, Char Kway Teow and More, data from KK Women's and Children's Hospital Dept of Nutrition and Dietetics, checked 19 Dec 2026: char kway teow 744 kcal, 38 g fat (384 g); ban mian 475 kcal (528 g). 744 - 475 = 269."}
+ ]},
+ "03-malay-stall-guess-SG": {"slides": [
+  {"kind": "shot", "image": "assets/app/mee-goreng.png", "kicker": "Malay stall", "title": "Mee goreng: guess the calories", "foot": "Slides: KKH dietitians via HealthXchange."},
+  {"kind": "card", "kicker": "Guess 1: mee goreng", "big": "500", "title": "One 309 g plate", "body": "Low in fibre. Add a vegetable side."},
+  {"kind": "card", "kicker": "Guess 2: ayam goreng", "big": "141", "big_color": "green", "title": "One 80 g piece", "body": "Take the skin off to cut the fat."},
+  {"kind": "card", "kicker": "Guess 3: mutton satay", "big": "31", "big_color": "green", "title": "Per stick, meat only", "body": "Dietitians' tip: 5 sticks, skip the peanut gravy, extra cucumber."},
+  {"kind": "card", "kicker": "Guess 4: lemak cili padi", "big": "342", "title": "Ayam masak lemak cili padi", "body": "One 293 g serving. About 70% of a day's saturated fat."},
+  {"cta": true, "foot": "Source: HealthXchange (SingHealth), Best and Worst Singapore Hawker Malay Foods: Biryani, Rendang, Lemak Cili Padi and More, data from KK Women's and Children's Hospital Dept of Nutrition and Dietetics, checked 19 Dec 2026: mee goreng 500 kcal (309 g); ayam goreng 141 (80 g); mutton satay meat only 31 (11 g); ayam masak lemak cili padi 342 (293 g)."}
+ ]}
+}

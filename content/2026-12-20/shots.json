@@ -1,0 +1,3 @@
+[{"query": "fried rice", "dish": "Fried rice (takeout side)", "mods": [], "out": "assets/app/fried-rice-takeout.png"},
+ {"query": "char kway", "dish": "Char kway teow", "mods": [], "out": "assets/app/char-kway-teow.png"},
+ {"query": "mee goreng", "dish": "Mee goreng mamak", "mods": [], "out": "assets/app/mee-goreng.png"}]
