@@ -1,0 +1,20 @@
+[
+ {
+  "query": "plain rice",
+  "dish": "Plain rice",
+  "mods": [],
+  "out": "assets/app/plain-rice.png"
+ },
+ {
+  "query": "mee siam",
+  "dish": "Mee siam",
+  "mods": [],
+  "out": "assets/app/mee-siam.png"
+ },
+ {
+  "query": "bubble",
+  "dish": "Bubble tea (milk tea, pearls)",
+  "mods": [],
+  "out": "assets/app/boba-default.png"
+ }
+]

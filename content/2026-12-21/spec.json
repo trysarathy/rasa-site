@@ -1,0 +1,135 @@
+{
+ "01-chipotle-burrito-decoded-US": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/plain-rice.png",
+    "kicker": "Chipotle",
+    "title": "Your burrito: 1,290 kcal",
+    "foot": "App 200 (plain rice): Rasa estimate. Slides: Chipotle US."
+   },
+   {
+    "kind": "card",
+    "kicker": "The wrap",
+    "big": "320",
+    "title": "Flour tortilla",
+    "body": "Just the tortilla. Before anything goes in."
+   },
+   {
+    "kind": "card",
+    "kicker": "The fillings",
+    "big": "520",
+    "title": "Chicken, white rice, black beans",
+    "body": "180 + 210 + 130.\n4 oz scoops each."
+   },
+   {
+    "kind": "card",
+    "kicker": "The toppings",
+    "big": "+450",
+    "title": "Cheese, sour cream, guac",
+    "body": "110 + 110 + 230.\nGuacamole alone is 230."
+   },
+   {
+    "kind": "card",
+    "kicker": "The swap",
+    "big": "565",
+    "big_color": "green",
+    "title": "Bowl: chicken, rice, beans, fajita veggies, fresh tomato salsa",
+    "body": "180 + 210 + 130 + 20 + 25.\nSame base. 725 less."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Chipotle US Nutrition Facts paper menu (chipotle.com, US-Nutrition-Facts-Paper-Menu-3-2025.pdf, codes OCT-2024-US), checked 20 Dec 2026: flour tortilla (burrito) 320; chicken 180 (4 oz); white rice 210 (4 oz); black beans 130 (4 oz); cheese 110 (1 oz); sour cream 110 (2 oz); guacamole 230 (4 oz); fajita vegetables 20 (2 oz); fresh tomato salsa 25 (4 oz). 320 + 520 + 450 = 1,290; 1,290 - 565 = 725."
+   }
+  ]
+ },
+ "02-malay-breakfast-ranked-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/mee-siam.png",
+    "kicker": "Malay breakfast",
+    "title": "Ranked: lightest to heaviest",
+    "foot": "App figure 520: Rasa estimate. Slides: KKH dietitians via HealthXchange."
+   },
+   {
+    "kind": "card",
+    "kicker": "#1 lightest",
+    "big": "359",
+    "big_color": "green",
+    "title": "Beehoon soto",
+    "body": "A 902 g bowl. Ask for more bean sprouts."
+   },
+   {
+    "kind": "card",
+    "kicker": "#2",
+    "big": "571",
+    "title": "Mee rebus",
+    "body": "One 571 g plate."
+   },
+   {
+    "kind": "card",
+    "kicker": "#3",
+    "big": "694",
+    "title": "Mee siam",
+    "body": "One 655 g plate. Leaving the gravy halves the sodium."
+   },
+   {
+    "kind": "card",
+    "kicker": "#4 heaviest",
+    "big": "798",
+    "title": "Lontong with sayur lodeh",
+    "body": "One 775 g bowl. 439 more than beehoon soto. Leave the soup."
+   },
+   {
+    "cta": true,
+    "foot": "Source: HealthXchange (SingHealth), Best and Worst Singapore Hawker Malay Breakfast Foods: Nasi Lemak, Mee Siam, Soto and More, data from KK Women's and Children's Hospital Dept of Nutrition and Dietetics, checked 20 Dec 2026: beehoon soto 359 kcal (902 g); mee rebus 571 (571 g); mee siam 694 (655 g); lontong with sayur lodeh 798 (775 g). 798 - 359 = 439."
+   }
+  ]
+ },
+ "03-pearl-milk-tea-guess-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/boba-default.png",
+    "kicker": "Bubble tea",
+    "title": "Pearl milk tea: guess the calories",
+    "foot": "App sugar chips: Rasa estimate. Slides: HK Centre for Food Safety."
+   },
+   {
+    "kind": "card",
+    "kicker": "Guess 1: one cup",
+    "big": "400",
+    "title": "Pearl milk tea, regular sugar",
+    "body": "Average of shop cups tested (about 520 g each)."
+   },
+   {
+    "kind": "card",
+    "kicker": "Guess 2: just the pearls",
+    "big": "170",
+    "title": "The tapioca pearls",
+    "body": "About 40% of the whole drink."
+   },
+   {
+    "kind": "card",
+    "kicker": "Guess 3: jasmine green tea",
+    "big": "170",
+    "big_color": "green",
+    "title": "Same shop, no pearls, no milk",
+    "body": "Regular sugar: 36 g a cup.\nNo added sugar: 0.32 g."
+   },
+   {
+    "kind": "card",
+    "kicker": "The ask",
+    "big": "11 g",
+    "big_color": "green",
+    "title": "\"No added sugar\" milk tea",
+    "body": "Pearl milk tea sugar per cup: 26 g regular, 11 g with no added sugar."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Centre for Food Safety Hong Kong and Consumer Council, Sugar and energy in tea based beverages (Trade Consultation Forum, 22 Feb 2019; 127 shop drinks sampled 2018), cfs.gov.hk, checked 20 Dec 2026: pearl tapioca milk tea regular 400 kcal per serve on average, 170 kcal (40%) from the pearls; sugar per cup 26 g regular, 11 g no added sugar; jasmine green tea 170 kcal per cup, sugar 36 g regular, 0.32 g no added sugar."
+   }
+  ]
+ }
+}
