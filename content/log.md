@@ -120,3 +120,16 @@ Buffer drafts made 2026-12-19 run (folder content/2026-12-20):
 - Note: nothing has posted since 12-11. Buffer now holds about 56 drafts, nothing scheduled.
 - Source notes: Roll Play Grill (US Vietnamese chain) nutrition PDF 4.27.26 was checked for a pho vs banh mi set but dropped: only Beef Brisket Pho 552 sits on the same row as its name; the other values are scrambled in the PDF text. Benihana steamed rice (6 oz) and chicken rice (9.03 oz) are different portion sizes; the slide says so.
 - App data to check: app "Fried rice (takeout side)" 520 shows "Source: Panda Express published nutrition"; app char kway teow 744 and mee goreng mamak 500 match KKH.
+
+| 2026-12-21 (drafts) | 01-chipotle-burrito-decoded-US | Your order, decoded: Chipotle burrito tortilla 320 + chicken 180 + white rice 210 + black beans 130 + cheese 110 + sour cream 110 + guacamole 230 = 1,290 vs bowl chicken + rice + beans + fajita veggies 20 + fresh tomato salsa 25 = 565 (slide 1 app shot of plain rice 200, Rasa estimate) | Chipotle US Nutrition Facts paper menu, chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf (codes OCT-2024-US), opened 2026-12-20 |
+| 2026-12-21 (drafts) | 02-malay-breakfast-ranked-SG | Rank these: beehoon soto 359 (902 g), mee rebus 571 (571 g), mee siam 694 (655 g), lontong with sayur lodeh 798 (775 g) (slide 1 app shot of mee siam 520, Rasa estimate) | HealthXchange Best and Worst Singapore Hawker Malay Breakfast Foods: Nasi Lemak, Mee Siam, Soto and More, KKH dietitians, opened 2026-12-20 |
+| 2026-12-21 (drafts) | 03-pearl-milk-tea-guess-SG | Guess the calories: pearl milk tea regular 400 kcal a cup (about 520 g), pearls 170 (40%), jasmine green tea 170; sugar 26 g regular vs 11 g no added sugar (slide 1 app shot of bubble tea 335, HPB source; sugar chips Rasa estimate) | Centre for Food Safety Hong Kong and Consumer Council, Sugar and energy in tea based beverages (forum 22 Feb 2019), cfs.gov.hk, opened 2026-12-20 |
+
+Buffer drafts made 2026-12-20 run (folder content/2026-12-21):
+- TikTok: chipotle 6b27ce55c7a6e541bd36c81c, malay breakfast 6b27ce55ba690c34a14688b4, pearl milk tea 6b27ce56c7a6e541bd36c81e
+- YouTube Shorts: chipotle 6b27ce56425e7504c4a5d3a5, malay breakfast 6b27ce57cdca2b4c2a84fd99
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (Your order decoded, Rank these, Guess the calories).
+- Note: nothing has posted since 12-11. Buffer now holds 55 Rasa drafts (33 TikTok, 22 YouTube), nothing scheduled.
+- Source notes: Chipotle's older Jul 2022 paper menu PDF gives the same numbers. The CFS study is Hong Kong shop drinks sampled in 2018 (averages; pearl milk tea range 270 to 490 kcal); it has no half-sugar level and no kcal for the no-added-sugar version, so only sugar grams were used for that. Unused SG sources checked: HealthXchange Indian noodles/rice page (rojak 299 / 116 g, chickpeas in curry 305 / 253 g) is open for a future set; HealthHub lower-calorie hawker page and HealthXchange food court page have no numbers besides CKT 744.
+- App data to check: app mee siam 520 vs KKH 694 (655 g), shows Estimate; app has no Chipotle/burrito dish, so a plain rice shot was used for slide 1.
