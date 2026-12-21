@@ -1,0 +1,136 @@
+{
+ "01-panda-rice-vs-chow-mein-US": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/chow-mein-top.png",
+    "kicker": "Panda Express",
+    "title": "Chow mein or rice: which has more?",
+    "foot": "App figure 510: Rasa estimate (older). Panda's page today: 520."
+   },
+   {
+    "kind": "card",
+    "kicker": "Plain white rice",
+    "big": "570",
+    "title": "White steamed rice",
+    "body": "The plain one. 12 oz side."
+   },
+   {
+    "kind": "card",
+    "kicker": "The noodles",
+    "big": "520",
+    "title": "Chow mein",
+    "body": "Same 12 oz side.\n50 less than the plain rice.",
+    "big_color": "green"
+   },
+   {
+    "kind": "card",
+    "kicker": "The fried one",
+    "big": "610",
+    "title": "Fried rice",
+    "body": "Also 12 oz.\nOnly 40 more than white rice."
+   },
+   {
+    "kind": "card",
+    "kicker": "The swap",
+    "big": "375",
+    "title": "Half white rice, half Super Greens",
+    "body": "Half of each listed side: 285 + 90.\n195 less than a full side of rice.",
+    "big_color": "green"
+   },
+   {
+    "cta": true,
+    "foot": "Source: Panda Express Nutrition & Allergen Info, pandaexpress.com/nutritioninformation (checked 21 Dec 2026): White Steamed Rice 570 cal (12 oz), Chow Mein 520 (12 oz), Fried Rice 610 (12 oz), Super Greens 180 (10 oz). Our sums: 570 / 2 + 180 / 2 = 375; 570 - 375 = 195."
+   }
+  ]
+ },
+ "02-local-desserts-ranked-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/mango-sticky-rice.png",
+    "kicker": "Dessert stall",
+    "title": "4 local desserts, ranked by calories",
+    "foot": "App figure 420: Rasa estimate. Slides: MOH Malaysia list."
+   },
+   {
+    "kind": "card",
+    "kicker": "#1 lightest",
+    "big": "200",
+    "title": "Cheng tng",
+    "body": "One 400 g bowl.",
+    "big_color": "green"
+   },
+   {
+    "kind": "card",
+    "kicker": "#2",
+    "big": "250",
+    "title": "Ice kacang",
+    "body": "Also a 400 g bowl."
+   },
+   {
+    "kind": "card",
+    "kicker": "#3",
+    "big": "278",
+    "title": "Cendol",
+    "body": "One 200 ml glass. Half the size of the ice kacang, and still more."
+   },
+   {
+    "kind": "card",
+    "kicker": "#4 heaviest",
+    "big": "415",
+    "title": "Pulut hitam",
+    "body": "One 367 g bowl of black glutinous rice porridge. About two bowls of cheng tng."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Ministry of Health Malaysia, Nutrition Division, BeSS calorie list (hq.moh.gov.my, BeSS Bank Calorie PDF), checked 21 Dec 2026: cheng tng 200 kcal (1 bowl, 400 g); ais kacang 250 (1 rice bowl, 400 g); cendol 278 (1 glass, 200 ml); bubur pulut hitam 415 (1 bowl, 367 g). Stall recipes and portions vary."
+   }
+  ]
+ },
+ "03-indian-stall-guess-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/chole-bhature.png",
+    "kicker": "Indian stall",
+    "title": "Chickpea curry: guess the calories",
+    "foot": "App 900 is with 2 fried bhature: Rasa estimate. Slides: KKH."
+   },
+   {
+    "kind": "card",
+    "kicker": "Guess 1: just the curry",
+    "big": "305",
+    "title": "Chickpeas in curry",
+    "body": "One 253 g serving, no bread.",
+    "big_color": "green"
+   },
+   {
+    "kind": "card",
+    "kicker": "Guess 2: Indian rojak",
+    "big": "299",
+    "title": "About the same calories",
+    "body": "But only 116 g. Less than half the weight of the chickpeas."
+   },
+   {
+    "kind": "card",
+    "kicker": "Guess 3: samosa",
+    "big": "206",
+    "title": "Vegetable samosa",
+    "body": "68 g of it."
+   },
+   {
+    "kind": "card",
+    "kicker": "The ask",
+    "big": "Share it",
+    "title": "Split the chickpea curry",
+    "body": "The dietitians' own tip: share it with someone. Half is about 153 kcal.",
+    "big_color": "green"
+   },
+   {
+    "cta": true,
+    "foot": "Source: HealthXchange (SingHealth), Best and Worst Singapore Hawker Indian Noodles and Rice Dishes: Mutton Dum Biryani, Indian Rojak, data from KK Women's and Children's Hospital dietitians, checked 21 Dec 2026: chickpeas in curry 305 kcal (253 g); Indian rojak 299 (116 g); vegetable samosa 206 (68 g). 305 / 2 = 152.5."
+   }
+  ]
+ }
+}
