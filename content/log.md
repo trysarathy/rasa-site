@@ -133,3 +133,15 @@ Buffer drafts made 2026-12-20 run (folder content/2026-12-21):
 - Note: nothing has posted since 12-11. Buffer now holds 55 Rasa drafts (33 TikTok, 22 YouTube), nothing scheduled.
 - Source notes: Chipotle's older Jul 2022 paper menu PDF gives the same numbers. The CFS study is Hong Kong shop drinks sampled in 2018 (averages; pearl milk tea range 270 to 490 kcal); it has no half-sugar level and no kcal for the no-added-sugar version, so only sugar grams were used for that. Unused SG sources checked: HealthXchange Indian noodles/rice page (rojak 299 / 116 g, chickpeas in curry 305 / 253 g) is open for a future set; HealthHub lower-calorie hawker page and HealthXchange food court page have no numbers besides CKT 744.
 - App data to check: app mee siam 520 vs KKH 694 (655 g), shows Estimate; app has no Chipotle/burrito dish, so a plain rice shot was used for slide 1.
+
+| 2026-12-22 (drafts) | 01-panda-rice-vs-chow-mein-US | This vs that: Panda Express 12 oz sides: white steamed rice 570 vs chow mein 520, fried rice 610; half rice + half Super Greens 375 (slide 1 app shot of chow mein 510, Rasa estimate, older) | Panda Express Nutrition & Allergen Info, pandaexpress.com/nutritioninformation, opened 2026-12-21 |
+| 2026-12-22 (drafts) | 02-local-desserts-ranked-SG | Rank these: cheng tng 200 (400 g), ice kacang 250 (400 g), cendol 278 (200 ml), pulut hitam 415 (367 g) (slide 1 app shot of mango sticky rice 420, Rasa estimate) | MOH Malaysia BeSS Bank Calorie PDF, hq.moh.gov.my, opened 2026-12-21 |
+| 2026-12-22 (drafts) | 03-indian-stall-guess-SG | Guess the calories: chickpeas in curry 305 (253 g), Indian rojak 299 (116 g), vegetable samosa 206 (68 g) (slide 1 app shot of chole bhature 900, Rasa estimate) | HealthXchange Best and Worst Singapore Hawker Indian Noodles and Rice Dishes, KKH dietitians, opened 2026-12-21 |
+
+Buffer drafts made 2026-12-21 run (folder content/2026-12-22):
+- TikTok: panda 6b292069fecddc73fe9e4648, desserts 6b29206afef3598bb3e54339, indian guess 6b29206afef3598bb3e54350
+- YouTube Shorts: panda 6b29206afef3598bb3e54351, desserts 6b29206bfecddc73fe9e464c
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (This vs that, Rank these, Guess the calories).
+- Note: nothing has posted since 12-11. Buffer now holds 60 Rasa drafts (36 TikTok, 24 YouTube), nothing scheduled.
+- App data to check: app chow mein 510 / fried rice 520 vs Panda's page 520 / 610; app samosa 260 vs KKH 206 (68 g). App has no local desserts (cheng tng, ice kacang, cendol).

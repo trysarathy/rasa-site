@@ -1,6 +1,6 @@
 # Post stats
 
-Buffer metrics refreshed 2026-12-20 evening run (TikTok metrics as of 2026-12-19 20:51 UTC, YouTube 2026-12-20 05:46 UTC). Nothing sent in the last 7 days. TikTok average watch times were revised down by Buffer: bubble tea 2.64 s (was 2.79), hawker heavyweights 1.67 (was 1.99), Panda Express 1.43 (was 1.65); kopi unchanged at 2.44.
+Buffer metrics refreshed 2026-12-21 evening run (TikTok metrics as of 2026-12-20 23:44 UTC, YouTube 2026-12-21 09:12 UTC). Nothing sent in the last 7 days; the four 12-10/12-11 posts are unchanged since yesterday.
 
 | date | set | format | TikTok views | avg watch (s) | YouTube views | X impressions |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,7 @@ Buffer metrics refreshed 2026-12-20 evening run (TikTok metrics as of 2026-12-19
 | 2026-12-18 | (nothing posted: 46 drafts waiting for approval) | | | | | |
 | 2026-12-19 | (nothing posted: about 51 drafts waiting for approval) | | | | | |
 | 2026-12-20 | (nothing posted: about 56 drafts waiting for approval) | | | | | |
+| 2026-12-21 | (nothing posted: 55 drafts waiting before tonight's 5) | | | | | |
 
 Best average watch time so far: bubble tea (2.64 s; it read 3.04 s on 12-12, so no post is over 3 s yet). Worst: Panda Express (1.43 s).
 No app-screenshot slide-1 set has been posted yet, so the new format is still untested.
