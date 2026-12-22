@@ -1,0 +1,32 @@
+{
+ "01-wagamama-katsu-veg-vs-chicken-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/plain-rice.png", "kicker": "Wagamama", "title": "Veggie or chicken katsu: which is heavier?", "foot": "App: plain rice 200, Rasa estimate. Slides: Wagamama's menu."},
+   {"kind": "card", "kicker": "The classic", "big": "988", "title": "Chicken katsu curry", "body": "Panko chicken, sticky white rice, curry sauce, salad, pickles."},
+   {"kind": "card", "kicker": "The veggie one", "big": "1,216", "title": "Yasai katsu curry", "body": "Sweet potato and aubergine katsu.\n228 more than the chicken."},
+   {"kind": "card", "kicker": "The spicy one", "big": "1,115", "title": "Hot chicken katsu curry", "body": "127 more than the classic."},
+   {"kind": "card", "kicker": "The swap", "big": "565", "title": "Chicken katsu salad", "body": "Same panko chicken on leaves, no rice.\n423 less than the curry.", "big_color": "green"},
+   {"cta": true, "foot": "Source: wagamama.com menu pages (UK menu), checked 22 Dec 2026: chicken katsu curry 988 kcal; yasai katsu curry 1,216; hot chicken katsu curry 1,115; chicken katsu salad 565 (dressing on the side). US restaurant figures may differ. Our sums: 1,216 - 988 = 228; 1,115 - 988 = 127; 988 - 565 = 423."}
+  ]
+ },
+ "02-hawker-salt-ranked-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/fishball-noodle-soup.png", "kicker": "Not calories: salt", "title": "4 hawker dishes ranked by salt", "foot": "App 360 kcal: Rasa estimate. Salt slides: NUH dietitians."},
+   {"kind": "card", "kicker": "#1 least salt", "big": "3.0 g", "title": "Nasi lemak with chicken wing", "body": "One serving.", "big_color": "green"},
+   {"kind": "card", "kicker": "#2", "big": "3.6 g", "title": "Chicken briyani", "body": "One serving."},
+   {"kind": "card", "kicker": "#3", "big": "6.3 g", "title": "Lor mee", "body": "Already over a day's 5 g."},
+   {"kind": "card", "kicker": "#4 most salt", "big": "9.5 g", "title": "Fishball noodle soup", "body": "Almost two days' salt.\nThe dietitians' tip: don't finish the soup."},
+   {"cta": true, "foot": "Source: NUHS+, What's in your dabao (24 Nov 2025, with NUH dietitians Tan Kim Fong and Low Choon Hui), nuhsplus.edu.sg, checked 22 Dec 2026: salt per serving: fishball noodles soup 9.5 g, lor mee 6.3 g, chicken briyani 3.6 g, nasi lemak (with chicken wing) 3.0 g; daily salt under 5 g. Serving size not stated."}
+  ]
+ },
+ "03-kopi-sugar-one-word-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/kopi-c-kosong.png", "kicker": "Kopi order", "title": "Your kopi: 4 teaspoons of sugar", "foot": "App kopi-C kosong 26 kcal: Rasa's HPB-based figures."},
+   {"kind": "card", "kicker": "Plain kopi", "big": "4 tsp", "title": "Kopi", "body": "Sugar and condensed milk, the default."},
+   {"kind": "card", "kicker": "Less sweet", "big": "3.5 tsp", "title": "Kopi siew dai", "body": "Only half a teaspoon less."},
+   {"kind": "card", "kicker": "The words that work", "big": "0.5 tsp", "title": "Kopi C kosong", "body": "Evaporated milk, no sugar.\n3.5 teaspoons less than kopi.", "big_color": "green"},
+   {"kind": "card", "kicker": "For comparison", "big": "8 tsp", "title": "Milk tea with pearls, 100% sugar", "body": "Two cups of kopi's worth."},
+   {"cta": true, "foot": "Source: NUHS+, What's in your dabao (24 Nov 2025, with NUH dietitians), nuhsplus.edu.sg, checked 22 Dec 2026: sugar in teaspoons: kopi 4, kopi siew dai 3.5, kopi C kosong 0.5, milk tea with pearls at 100% sugar 8. Our sums: 4 - 0.5 = 3.5; 8 / 4 = 2."}
+  ]
+ }
+}
