@@ -145,3 +145,16 @@ Buffer drafts made 2026-12-21 run (folder content/2026-12-22):
 - Inbox: both Drive folders empty again; formats from the starting bank (This vs that, Rank these, Guess the calories).
 - Note: nothing has posted since 12-11. Buffer now holds 60 Rasa drafts (36 TikTok, 24 YouTube), nothing scheduled.
 - App data to check: app chow mein 510 / fried rice 520 vs Panda's page 520 / 610; app samosa 260 vs KKH 206 (68 g). App has no local desserts (cheng tng, ice kacang, cendol).
+
+| 2026-12-23 (drafts) | 01-wagamama-katsu-veg-vs-chicken-US | This vs that: Wagamama chicken katsu curry 988 vs yasai (veg) katsu curry 1,216 (+228), hot chicken katsu curry 1,115 (+127), chicken katsu salad 565 (-423) (slide 1 app shot of plain rice 200, Rasa estimate) | wagamama.com menu pages (UK menu): chicken-katsu-curry, yasai-katsu-curry-vegetables, hot-chicken-katsu-curry, chicken-katsu-salad, opened 2026-12-22 |
+| 2026-12-23 (drafts) | 02-hawker-salt-ranked-SG | Rank these (salt, not calories): nasi lemak with chicken wing 3.0 g, chicken briyani 3.6 g, lor mee 6.3 g, fishball noodles soup 9.5 g; daily under 5 g; tip: don't finish the soup (slide 1 app shot of fishball noodles 360, Rasa estimate) | NUHS+ "What's in your dabao" (24 Nov 2025, with NUH dietitians), nuhsplus.edu.sg, opened 2026-12-22 |
+| 2026-12-23 (drafts) | 03-kopi-sugar-one-word-SG | One word saves X: sugar teaspoons: kopi 4, kopi siew dai 3.5, kopi C kosong 0.5, milk tea with pearls 100% sugar 8 (slide 1 app shot of kopi C kosong 26 kcal, HPB-based) | NUHS+ "What's in your dabao" (24 Nov 2025), nuhsplus.edu.sg, opened 2026-12-22 |
+
+Buffer drafts made 2026-12-22 run (folder content/2026-12-23):
+- TikTok: wagamama 6b2a70dd7e85aa5318d51bbd, salt ranked 6b2a70ddf8057d7efad0a010, kopi sugar 6b2a70de25c10d342eecc1ca
+- YouTube Shorts: wagamama 6b2a70df28707afd79d98785, salt ranked 6b2a70df567320170e78d4e8
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (This vs that, Rank these, One word saves X).
+- Note: nothing has posted since 12-11. Buffer now holds about 65 Rasa drafts, nothing scheduled.
+- Source notes: Wagamama figures are its UK menu pages (no portion weights; US restaurants may differ, the slide says so). NUHS+ gives salt in grams and sugar in teaspoons, no kcal and no serving sizes. Checked and not used: HealthHub "eating light at a hawker centre" (only wanton noodles "a little over 400", Ipoh hor fun "less than 500"), HealthXchange pregnancy hawker page (dry fishball noodles about 370 kcal a bowl, KKH), Pei Wei (only a 2019 menu PDF, no current nutrition page).
+- App data to check: app fishball noodles 360 (soup) shows Estimate; KKH gives dry fishball noodles about 370. App has no katsu curry.
