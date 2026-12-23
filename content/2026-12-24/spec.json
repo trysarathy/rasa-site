@@ -1,0 +1,127 @@
+{
+ "01-yoshinoya-combo-decoded-US": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/plain-rice.png",
+    "kicker": "Yoshinoya",
+    "title": "Your combo bowl, decoded",
+    "foot": "App: plain rice 200, Rasa estimate. Slides: Yoshinoya's nutrition page."
+   },
+   {
+    "kind": "card",
+    "kicker": "Two proteins",
+    "big": "740",
+    "title": "Teriyaki chicken + beef",
+    "body": "Grilled teriyaki chicken 250.\nGyudon beef 490."
+   },
+   {
+    "kind": "card",
+    "kicker": "The base",
+    "big": "450",
+    "title": "White rice + mixed veggies",
+    "body": "Combo white rice 410.\nVeggies 40."
+   },
+   {
+    "kind": "card",
+    "kicker": "The total",
+    "big": "1,190",
+    "title": "Regular combo bowl",
+    "body": "Before any sauce or drink."
+   },
+   {
+    "kind": "card",
+    "kicker": "The swap",
+    "big": "580",
+    "title": "Regular grilled teriyaki chicken bowl",
+    "body": "Rice and veggies included.\n610 less than the combo.",
+    "big_color": "green"
+   },
+   {
+    "cta": true,
+    "foot": "Source: Yoshinoya America nutrition page (yoshinoyaamerica.com/nutrition, Nutrition Facts December 2025), checked 23 Dec 2026: regular combo bowl proteins teriyaki chicken 250, gyudon beef 490; combo base white rice 410; mixed veggies 40; regular grilled teriyaki chicken bowl (white rice, mixed veggies) 580. Values may vary about 10%. Our sums: 250 + 490 = 740; 410 + 40 = 450; 740 + 450 = 1,190; 1,190 - 580 = 610."
+   }
+  ]
+ },
+ "02-briyani-guess-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/char-kway-teow.png",
+    "kicker": "Guess the calories",
+    "title": "Char kway teow: 744. Now guess briyani.",
+    "foot": "App char kway teow 744: KKH dietitians' figure."
+   },
+   {
+    "kind": "card",
+    "kicker": "The answer",
+    "big": "1,100",
+    "title": "Nasi briyani chicken",
+    "body": "HPB's figure for one plate.\nAbout 350 more than char kway teow."
+   },
+   {
+    "kind": "card",
+    "kicker": "For scale: up to",
+    "big": "800",
+    "title": "Most eat-out meals: 700 to 800",
+    "body": "HPB's figure for a typical meal eaten out."
+   },
+   {
+    "kind": "card",
+    "kicker": "HPB's 500-calorie picks",
+    "big": "500",
+    "title": "Same stalls, lighter orders",
+    "body": "Nasi padang: 1 meat, 2 veg, gravy on the side.\nChapatti or thosai with dhal curry.\nYong tau foo soup with bee hoon.",
+    "big_color": "green"
+   },
+   {
+    "cta": true,
+    "foot": "Source: Health Promotion Board, 7 Tricks for Surviving the Food Court at Lunchtime (HealthHub, reviewed 27 Jun 2025), checked 23 Dec 2026: nasi briyani chicken 1,100; fried kway teow 745; most meals about 700-800; 500-calorie examples listed. App figure 744: KKH dietitians (HealthXchange). Our sum: 1,100 - 745 = 355."
+   }
+  ]
+ },
+ "03-juice-vs-boba-sugar-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/boba-default.png",
+    "kicker": "Sugar check",
+    "title": "Sugarcane juice or boba: which is sweeter?",
+    "foot": "App bubble tea 335 kcal: HPB figure."
+   },
+   {
+    "kind": "card",
+    "kicker": "Milk tea with pearls, 100% sugar",
+    "big": "8 tsp",
+    "title": "Bubble tea",
+    "body": "The sweetest on the list."
+   },
+   {
+    "kind": "card",
+    "kicker": "The soft drink",
+    "big": "7 tsp",
+    "title": "Cola",
+    "body": "Just 1 teaspoon behind the boba."
+   },
+   {
+    "kind": "card",
+    "kicker": "The 'healthy' one",
+    "big": "5.5 tsp",
+    "title": "Sugarcane juice",
+    "body": "Orange juice: 4.5 tsp.\nJuice still counts."
+   },
+   {
+    "kind": "card",
+    "kicker": "The swaps",
+    "big": "0-2 tsp",
+    "title": "Chinese tea, carrot juice, oolong 0% sugar",
+    "body": "Chinese tea 0.\nCarrot juice 2.\nRed oolong with aloe, no milk, 0% sugar: 2.",
+    "big_color": "green"
+   },
+   {
+    "cta": true,
+    "foot": "Source: NUHS+, What's in your dabao (24 Nov 2025, with NUH dietitians), nuhsplus.edu.sg, checked 23 Dec 2026: sugar in teaspoons: milk tea with pearl 100% sugar 8, cola soft drink 7, sugarcane juice 5.5, orange juice 4.5, carrot juice 2, red oolong bubble tea with aloe vera no milk 0% sugar 2, Chinese tea 0. Serving sizes not stated. Our sum: 8 - 7 = 1."
+   }
+  ]
+ }
+}
