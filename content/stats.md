@@ -1,10 +1,10 @@
 # Post stats
 
-Buffer metrics refreshed 2026-12-22 evening run (TikTok metrics as of 2026-12-21 18:53 UTC, YouTube 2026-12-21 09:12 UTC). Nothing sent in the last 7 days; the four 12-10/12-11 posts are unchanged.
+Buffer metrics refreshed 2026-12-23 evening run (TikTok metrics as of 2026-12-22 17:54 UTC, YouTube 2026-12-22 12:49 UTC). Nothing sent in the last 7 days; kopi TikTok moved 163 -> 164 views, the rest unchanged.
 
 | date | set | format | TikTok views | avg watch (s) | YouTube views | X impressions |
 |---|---|---|---|---|---|---|
-| 2026-12-10 | kopi-order | text slides | 163 | 2.44 | 19 | 1 (build-in-public tweet) |
+| 2026-12-10 | kopi-order | text slides | 164 | 2.44 | 19 | 1 (build-in-public tweet) |
 | 2026-12-11 | panda-express | text slides | 143 | 1.43 | 8 | - |
 | 2026-12-11 | hawker-heavyweights | text slides | 138 | 1.67 | 3 | - |
 | 2026-12-11 | bubble-tea | text slides, question caption | 151 | 2.64 | - (YouTube refused: daily posting limit) | - |
@@ -19,6 +19,7 @@ Buffer metrics refreshed 2026-12-22 evening run (TikTok metrics as of 2026-12-21
 | 2026-12-20 | (nothing posted: about 56 drafts waiting for approval) | | | | | |
 | 2026-12-21 | (nothing posted: 55 drafts waiting before tonight's 5) | | | | | |
 | 2026-12-22 | (nothing posted: about 60 drafts waiting before tonight's 5) | | | | | |
+| 2026-12-23 | (nothing posted: about 65 drafts waiting before tonight's 5) | | | | | |
 
 Best average watch time so far: bubble tea (2.64 s; it read 3.04 s on 12-12, so no post is over 3 s yet). Worst: Panda Express (1.43 s).
 No app-screenshot slide-1 set has been posted yet, so the new format is still untested.

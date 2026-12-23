@@ -158,3 +158,16 @@ Buffer drafts made 2026-12-22 run (folder content/2026-12-23):
 - Note: nothing has posted since 12-11. Buffer now holds about 65 Rasa drafts, nothing scheduled.
 - Source notes: Wagamama figures are its UK menu pages (no portion weights; US restaurants may differ, the slide says so). NUHS+ gives salt in grams and sugar in teaspoons, no kcal and no serving sizes. Checked and not used: HealthHub "eating light at a hawker centre" (only wanton noodles "a little over 400", Ipoh hor fun "less than 500"), HealthXchange pregnancy hawker page (dry fishball noodles about 370 kcal a bowl, KKH), Pei Wei (only a 2019 menu PDF, no current nutrition page).
 - App data to check: app fishball noodles 360 (soup) shows Estimate; KKH gives dry fishball noodles about 370. App has no katsu curry.
+
+| 2026-12-24 (drafts) | 01-yoshinoya-combo-decoded-US | Your order, decoded: Yoshinoya regular combo bowl teriyaki chicken 250 + gyudon beef 490 + white rice 410 + mixed veggies 40 = 1,190 vs regular grilled teriyaki chicken bowl 580 (-610) (slide 1 app shot of plain rice 200, Rasa estimate) | Yoshinoya America nutrition page, yoshinoyaamerica.com/nutrition (Nutrition Facts December 2025), opened 2026-12-23 |
+| 2026-12-24 (drafts) | 02-briyani-guess-SG | Guess the calories: nasi briyani chicken 1,100 vs fried kway teow 745; most eat-out meals about 700-800; HPB's 500-calorie picks (nasi padang 1 meat 2 veg gravy on side, chapatti/thosai with dhal, yong tau foo soup with bee hoon) (slide 1 app shot of char kway teow 744, KKH figure) | HPB, 7 Tricks for Surviving the Food Court at Lunchtime, HealthHub (reviewed 27 Jun 2025), opened 2026-12-23 |
+| 2026-12-24 (drafts) | 03-juice-vs-boba-sugar-SG | This vs that (sugar tsp): milk tea with pearls 100% 8, cola 7, sugarcane juice 5.5, orange juice 4.5, carrot juice 2, red oolong with aloe no milk 0% 2, Chinese tea 0 (slide 1 app shot of bubble tea 335, HPB figure) | NUHS+ "What's in your dabao" (24 Nov 2025), nuhsplus.edu.sg, opened 2026-12-23 |
+
+Buffer drafts made 2026-12-23 run (folder content/2026-12-24):
+- TikTok: yoshinoya 6b2bc2fa2bffa8fa055b373e, briyani guess 6b2bc2fb2bffa8fa055b373f, juice vs boba 6b2bc2fbcdc497646c7bca70
+- YouTube Shorts: yoshinoya 6b2bc2fcddcefce61a0057ba, briyani guess 6b2bc2fc2ab7af1bfcc7acea
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (Your order decoded, Guess the calories, This vs that).
+- Note: nothing has posted since 12-11. Buffer now holds about 70 Rasa drafts, nothing scheduled.
+- Source notes: Yoshinoya says values may vary about 10%; it never defines "TFC"; gyudon regular bowl lists 984 without veg but 779 with veg (not used). HPB 7-tricks page gives CKT 745 vs KKH 744 in the app. NUHS+ sugar list was also the source for yesterday's kopi set; boba 8 tsp repeats. Checked and not used: HealthHub festive foods page (pineapple tart 82, love letter 56, bak kwa 370 a slice: a CNY set once bak kwa / pineapple tart are in the app), HealthXchange SCH Christmas recipes, Mount Elizabeth Christmas swaps (no numbers).
+- App data to check: app chicken biryani 877 (override) vs HPB 1,100 nasi briyani chicken; app has no Yoshinoya / teriyaki bowl, no juices, no CNY snacks.
