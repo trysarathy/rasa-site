@@ -1,0 +1,35 @@
+{
+ "01-starbucks-chai-vs-matcha-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/masala-chai.png", "kicker": "Starbucks, grande", "title": "Iced chai or matcha? Same 190.",
+    "foot": "App: masala chai 110, Rasa estimate. Slides: Starbucks nutrition pages."},
+   {"kind": "card", "kicker": "Iced Chai Latte, grande", "big": "190", "title": "31 g sugar", "body": "16 fl oz, standard recipe.\nThe chai concentrate and classic syrup are both sweetened."},
+   {"kind": "card", "kicker": "Iced Matcha Latte, grande", "big": "190", "title": "25 g sugar", "body": "Same calories as the chai.\n6 g less sugar."},
+   {"kind": "card", "kicker": "Ordering it hot?", "big": "220", "title": "Hot matcha latte", "body": "29 g sugar.\nHot chai latte: 200 calories, 31 g sugar."},
+   {"kind": "card", "kicker": "The swaps", "big": "0-10 g", "title": "Less sugar, same tea", "body": "Iced Protein Matcha with sugar-free vanilla: 210 calories, 10 g sugar.\nIced Green Tea: 0 calories, 0 g sugar.", "big_color": "green"},
+   {"cta": true, "foot": "Source: Starbucks US nutrition pages (starbucks.com/menu/product/.../nutrition), grande 16 fl oz, standard recipes, checked 24 Dec 2026: Iced Chai Latte 190 cal, 31 g sugars; Iced Matcha Latte 190 cal, 25 g; Chai Latte (hot) 200 cal, 31 g; Matcha Latte (hot) 220 cal, 29 g; Iced Protein Matcha with Sugar-Free Vanilla Syrup 210 cal, 10 g; Iced Green Tea 0 cal, 0 g. Customised drinks vary. Our sum: 31 - 25 = 6."}
+  ]
+ },
+ "02-economy-rice-ranked-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/economy-rice.png", "kicker": "Rank these", "title": "Cai png: which plate is lightest?",
+    "foot": "App: economy rice 640, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Lightest: 1 veg + 1 fish", "big": "599", "title": "Rice, 1 veg, 1 fish", "body": "497 g plate.\nRice + 2 veg: 603 (580 g). Veg dishes aren't free.", "big_color": "green"},
+   {"kind": "card", "kicker": "Next: 1 veg + 1 meat", "big": "680", "title": "Rice, 1 veg, 1 meat", "body": "553 g plate."},
+   {"kind": "card", "kicker": "Then: 2 meats", "big": "757", "title": "Rice + 2 meat dishes", "body": "526 g plate."},
+   {"kind": "card", "kicker": "Heaviest: 2 meats, 1 fried", "big": "869", "title": "Rice + 1 fried meat + 1 meat", "body": "488 g plate: the smallest plate, the most calories.\n270 more than rice, veg and fish."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 24 Dec 2026, per default plate (white rice + dishes, derived data 2026): Economic rice (1 vegetable, 1 fish) 599 kcal, 497 g; (2 vegetables) 603, 580 g; (1 vegetable, 1 meat) 680, 553 g; (2 meats) 757, 526 g; (2 meats (1 fried)) 869, 488 g. Our sum: 869 - 599 = 270."}
+  ]
+ },
+ "03-chicken-rice-guess-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/chickenrice-default.png", "kicker": "Guess the calories", "title": "Roasted is 607. Guess steamed.",
+    "foot": "App: chicken rice (roasted) 607, HPB figure."},
+   {"kind": "card", "kicker": "The answer", "big": "475", "title": "Steamed chicken rice", "body": "One 346 g plate, HPB lab analysis.", "big_color": "green"},
+   {"kind": "card", "kicker": "The surprise", "big": "381", "title": "The rice alone", "body": "220 g of chicken rice rice.\nAbout 80% of the steamed plate."},
+   {"kind": "card", "kicker": "Roasted, same database", "big": "643", "title": "Roasted chicken rice", "body": "363 g plate.\n168 more than steamed."},
+   {"kind": "card", "kicker": "Also on the list", "big": "471", "title": "Soya sauce chicken rice", "body": "310 g plate.\nAbout the same as steamed."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 24 Dec 2026, per default plate: Steamed chicken rice 475 kcal, 346 g (lab analysis 2025); Steamed chicken rice (rice only) 381, 220 g (2025); Roasted chicken rice 643, 363 g (2025); Soya sauce chicken rice 471, 310 g (2023). App 607: HPB via HealthHub. Our sums: 381 / 475 = 80%; 643 - 475 = 168."}
+  ]
+ }
+}
