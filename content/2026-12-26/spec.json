@@ -1,0 +1,35 @@
+{
+ "01-jollibee-spaghetti-decoded-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/plain-rice.png", "kicker": "Your order, decoded", "title": "Jollibee spaghetti + thigh: 1,020.",
+    "foot": "App: plain rice 200, Rasa estimate. Slides: Jollibee USA nutrition PDF."},
+   {"kind": "card", "kicker": "The meal", "big": "1,020", "title": "Spaghetti + 1 Chickenjoy thigh + gravy", "body": "The spaghetti alone: 610.\n14.5 oz (411 g), 18 g sugar."},
+   {"kind": "card", "kicker": "Swap 1: the drumstick", "big": "860", "title": "Same meal, drumstick", "body": "Drumstick 220 vs thigh 380.\n160 less.", "big_color": "green"},
+   {"kind": "card", "kicker": "Swap 2: palabok", "big": "660", "title": "Palabok + 1 drumstick + gravy", "body": "360 less than where you started.", "big_color": "green"},
+   {"kind": "card", "kicker": "Watch the drink", "big": "280", "title": "22 fl oz Pepsi, no ice", "body": "Diet Pepsi: 0.\nLychee iced tea, 16 fl oz: 90."},
+   {"cta": true, "foot": "Source: Jollibee USA Nutrition Information, standard menu items, current as of 1 Oct 2026 (jollibeefoods.com/nutrition, PDF), checked 25 Dec 2026: Spaghetti with 1 pc Chickenjoy Thigh and Gravy 1,020 cal; with Drumstick 860; Jollibee Spaghetti 610 (411 g, 18 g sugars); Chickenjoy Thigh 380, Drumstick 220; Palabok with 1 pc Chickenjoy Drumstick and Gravy 660; Pepsi 22 fl oz no ice 280; Diet Pepsi 0; Lychee Iced Tea 90. Our sums: 1,020 - 860 = 160; 1,020 - 660 = 360."}
+  ]
+ },
+ "02-satay-guess-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/satay.png", "kicker": "Guess the calories", "title": "10 chicken satay, with sauce?",
+    "foot": "App: chicken satay 380, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "The answer", "big": "550", "title": "10 sticks with peanut sauce", "body": "55 per stick (27 g with sauce)."},
+   {"kind": "card", "kicker": "The surprise", "big": "220", "title": "The chicken alone", "body": "10 plain sticks, 22 each (10 g).\nThe sauce is the bigger half: 330.", "big_color": "green"},
+   {"kind": "card", "kicker": "The sauce", "big": "29", "title": "Per tablespoon", "body": "15 g of satay sauce.\nDip, don't pour."},
+   {"kind": "card", "kicker": "On the side", "big": "87", "title": "1 ketupat", "body": "95 g rice cake.\nMutton satay: 33 a stick (11 g)."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 25 Dec 2026, per default portion: Chicken satay with sauce 55 kcal per stick, 27 g (F11020021, derived 2026); Chicken satay 22 per stick, 10 g (F11020020, lab 2025); Satay sauce 29 per tbsp, 15 g (F10040002); Ketupat 87, 95 g (F05100063); Mutton satay 33 per stick, 11 g (F06060018). Our sums: 10 x 55 = 550; 10 x 22 = 220; 550 - 220 = 330."}
+  ]
+ },
+ "03-kaya-set-one-word-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/kaya-toast.png", "kicker": "One word saves 160", "title": "Kaya toast set? Say \"O kosong\".",
+    "foot": "App: kaya toast set 390, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "The set, as most order it", "big": "707", "title": "Kaya butter toast, 2 eggs, kopi", "body": "Toast 376 (94 g).\n2 soft-boiled eggs 138.\nKopi 193 (250 ml)."},
+   {"kind": "card", "kicker": "Kopi siu dai", "big": "150", "title": "Less sugar", "body": "43 less than kopi."},
+   {"kind": "card", "kicker": "Kopi C kosong", "big": "93", "title": "Evaporated milk, no sugar", "body": "100 less than kopi."},
+   {"kind": "card", "kicker": "Kopi O kosong", "big": "33", "title": "The set drops to 547", "body": "Black, no sugar.\n160 less, same toast and eggs.", "big_color": "green"},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 25 Dec 2026, per default portion: Kaya and butter toast 376 kcal, 94 g (lab 2025); Soft-boiled chicken egg 69, 55 g; Kopi 193, 250 ml; Kopi siu dai 150; Kopi C kosong 93; Kopi O kosong 33 (derived 2026). Our sums: 376 + 2 x 69 + 193 = 707; 707 - 193 + 33 = 547."}
+  ]
+ }
+}
