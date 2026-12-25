@@ -185,3 +185,16 @@ Buffer drafts made 2026-12-24 run (folder content/2026-12-25):
 - New source: HPB's SG FoodID replaced FOCOS. Its site calls a JSON backend (pphtpc.hpb.gov.sg/bff/v1/food-portal/foods?searchText=... and /foods/details/<crId>); use calculatedFoodNutrients (per default serving, edible portion applied), which is what the page shows, not per-100 g x weight. It covers teh/kopi by sugar level, wanton noodles dry 625 vs soup 631, bak kut teh dry 677 vs soup 258, kaya and butter toast 376, satay per stick. Avoid its yong tau foo rows (clear soup boiled 7 pieces 82 kcal / 745 g looks wrong; fried clear 1,179 > fried laksa 904).
 - Starbucks pages need JavaScript: WebFetch sees nothing; render with Playwright (starbucks.com is reachable from the shell).
 - App data to check: app economy rice (1 meat, 2 veg) 640 vs SG FoodID 2 veg + 1 meat 855 (743 g); app chicken rice 607 (roasted, 382 g) vs SG FoodID roasted 643 (363 g); app has steamed? no steamed chicken rice option; app masala chai 110 shows Estimate.
+
+| 2026-12-26 (drafts) | 01-jollibee-spaghetti-decoded-US | Your order, decoded: Jollibee spaghetti + 1 Chickenjoy thigh + gravy 1,020; drumstick version 860 (-160; drumstick 220 vs thigh 380); palabok + drumstick + gravy 660 (-360); spaghetti alone 610 (411 g, 18 g sugar); Pepsi 22 fl oz no ice 280, Diet Pepsi 0, lychee iced tea 16 fl oz 90 (slide 1 app shot of plain rice 200, Rasa estimate) | Jollibee USA Nutrition Information PDF, current as of 1 Oct 2026, linked from jollibeefoods.com/nutrition, opened 2026-12-25 |
+| 2026-12-26 (drafts) | 02-satay-guess-SG | Guess the calories: 10 chicken satay with sauce 550 (55/stick, 27 g); plain 220 (22/stick, 10 g), sauce 330; satay sauce 29/tbsp (15 g); ketupat 87 (95 g); mutton satay 33/stick (11 g) (slide 1 app shot of chicken satay 380, Rasa estimate) | HPB SG FoodID detail pages F11020021, F11020020, F10040002, F05100063, F06060018, opened 2026-12-25 |
+| 2026-12-26 (drafts) | 03-kaya-set-one-word-SG | One word saves X: kaya butter toast 376 (94 g) + 2 soft-boiled eggs 138 + kopi 193 = 707; kopi siu dai 150, kopi C kosong 93, kopi O kosong 33 -> set 547 (-160) (slide 1 app shot of kaya toast set 390, Rasa estimate) | HPB SG FoodID F05020057, F01060006, D09010035/42/37/40, opened 2026-12-25 |
+
+Buffer drafts made 2026-12-25 run (folder content/2026-12-26):
+- TikTok: jollibee 6b2e657a2b0a871074cf4b82, satay 6b2e657a6a8dfd2bf7c547c6, kaya set 6b2e657b2b0a871074cf4b84
+- YouTube Shorts: jollibee 6b2e657b6a8dfd2bf7c547c8, satay 6b2e657b20526577bb574e85
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (Your order decoded, Guess the calories, One word saves X).
+- Note: nothing has posted since 12-11. Buffer now holds about 80 Rasa drafts, nothing scheduled.
+- New source: Jollibee USA publishes a full nutrition PDF (S3 link on jollibeefoods.com/nutrition): Chickenjoy, spaghetti, palabok, burgersteak, Yum burgers, rice sides, drinks. Good for a future rank set (e.g. Yum 360 vs Angus Aloha 787).
+- App data to check: app chicken satay 380 (10 sticks, + peanut sauce 150) vs SG FoodID 220 plain / 550 with sauce; app kaya toast set 390 (2 toast + 2 eggs, butter +70) vs SG FoodID kaya butter toast 376 + 2 eggs 138 = 514. App has no Jollibee / Filipino spaghetti / palabok.
