@@ -198,3 +198,17 @@ Buffer drafts made 2026-12-25 run (folder content/2026-12-26):
 - Note: nothing has posted since 12-11. Buffer now holds about 80 Rasa drafts, nothing scheduled.
 - New source: Jollibee USA publishes a full nutrition PDF (S3 link on jollibeefoods.com/nutrition): Chickenjoy, spaghetti, palabok, burgersteak, Yum burgers, rice sides, drinks. Good for a future rank set (e.g. Yum 360 vs Angus Aloha 787).
 - App data to check: app chicken satay 380 (10 sticks, + peanut sauce 150) vs SG FoodID 220 plain / 550 with sauce; app kaya toast set 390 (2 toast + 2 eggs, butter +70) vs SG FoodID kaya butter toast 376 + 2 eggs 138 = 514. App has no Jollibee / Filipino spaghetti / palabok.
+
+| 2026-12-27 (drafts) | 01-kura-sushi-ranked-US | Rank these: Kura Sushi tuna nigiri 70, salmon nigiri 90, spicy tuna roll 130, tonkotsu ramen 500, shoyu 530, miso 570, tantanmen 640, assorted vegetable tempura 860 = panko tuna sticks 860, edamame 140 (slide 1 app shot of California roll 255, Rasa estimate) | Kura Sushi USA Nutrition Menu PDF (MenuTrinfo, updated 11/01/26), linked from kurasushi.com/menu/nutrition, opened 2026-12-26 |
+| 2026-12-27 (drafts) | 02-pho-vs-banh-mi-SG | This vs that: beef pho 765 (879 g) vs beef banh mi 426 (224 g, -339); chicken pho 827 (773 g); chicken banh mi 392, pork banh mi 437 (slide 1 app shot of pho bo 450, Rasa estimate) | HPB SG FoodID F05060012, F05060030 (lab 2026), F05020004/22/84 (lab 2018), opened 2026-12-26 |
+| 2026-12-27 (drafts) | 03-carrot-cake-guess-SG | Guess the calories: fried carrot cake black 586 (331 g, 17.4 g sugar) vs white 462 (321 g, 0.6 g sugar), 124 apart (slide 1 app shot of fried carrot cake 500, Rasa estimate) | HPB SG FoodID F05100054, F05100055 (lab 2025), opened 2026-12-26 |
+
+Buffer drafts made 2026-12-26 run (folder content/2026-12-27):
+- TikTok: kura 6b2fb71a20526577bbc8a224, pho vs banh mi 6b2fb71b2b0a87107441786f, carrot cake 6b2fb71bb240e18b87efb818
+- YouTube Shorts: kura 6b2fb7222b0a87107441792a, pho vs banh mi 6b2fb7233b7750b7eafc3c85
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (Rank these, This vs that, Guess the calories).
+- Note: nothing has posted since 12-11. Buffer now holds about 85 Rasa drafts, nothing scheduled.
+- New source: Kura Sushi USA nutrition PDF (kurasushi.com/menu/nutrition links the latest PDF; pdftotext -layout reads it cleanly). Values are per menu item; the PDF does not say plate = 2 pieces (single pieces are marked [1PC]). Also has desserts (taiyaki ice cream 450, vanilla ice cream 310) and drinks.
+- Unused, for later: SG FoodID seafood tom yum red 362 (541 g) vs clear 207 (546 g); Thai milk tea 276 (400 ml, 42 g sugar); seafood tom yum ban mian soup 613 (1,057 g).
+- App data to check: app pho bo 450 (1 large bowl, Estimate) vs SG FoodID beef pho 765 (879 g); app banh mi 500 vs SG FoodID 392-437; app fried carrot cake 500 vs black 586 / white 462 (app has no black/white option); app tom yum 200 vs clear 207 / red 362.
