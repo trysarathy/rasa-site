@@ -1,0 +1,127 @@
+{
+ "01-kura-sushi-ranked-US": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/california-roll.png",
+    "kicker": "Rank these: Kura Sushi",
+    "title": "Kura's heaviest item? The vegetables.",
+    "foot": "App: California roll 255, Rasa estimate. Slides: Kura Sushi USA."
+   },
+   {
+    "kind": "card",
+    "kicker": "Lightest: nigiri",
+    "big": "70",
+    "title": "Tuna nigiri",
+    "body": "Salmon nigiri 90.\nSpicy tuna roll 130.",
+    "big_color": "green"
+   },
+   {
+    "kind": "card",
+    "kicker": "Middle: ramen",
+    "big": "500",
+    "title": "Tonkotsu ramen",
+    "body": "Shoyu ramen 530.\nMiso ramen 570."
+   },
+   {
+    "kind": "card",
+    "kicker": "Heavier",
+    "big": "640",
+    "title": "Tantanmen",
+    "body": "The heaviest noodle bowl on the menu."
+   },
+   {
+    "kind": "card",
+    "kicker": "Heaviest",
+    "big": "860",
+    "title": "Assorted vegetable tempura",
+    "body": "Tied with panko tuna sticks: 860.\nWant a side? Edamame is 140."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Kura Sushi USA Nutrition Menu (prepared by MenuTrinfo, updated 11/01/26), kurasushi.com/menu/nutrition, PDF opened 26 Dec 2026, calories per menu item as listed: Tuna nigiri 70; Salmon nigiri 90; Spicy Tuna Roll 130; Tonkotsu Ramen 500; Shoyu Ramen 530; Miso Ramen 570; Tantanmen 640; Assorted Vegetable Tempura 860; Panko Tuna Sticks 860; Edamame 140. Values may vary (handcrafted items)."
+   }
+  ]
+ },
+ "02-pho-vs-banh-mi-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/pho-bo.png",
+    "kicker": "This vs that",
+    "title": "Pho or banh mi: which is heavier?",
+    "foot": "App: pho bo 450, Rasa estimate. Slides: HPB SG FoodID."
+   },
+   {
+    "kind": "card",
+    "kicker": "Beef pho",
+    "big": "765",
+    "title": "1 bowl (879 g)",
+    "body": "57 g protein.\nIt's a big bowl."
+   },
+   {
+    "kind": "card",
+    "kicker": "Beef banh mi",
+    "big": "426",
+    "title": "1 sandwich (224 g)",
+    "body": "339 less than the beef pho.",
+    "big_color": "green"
+   },
+   {
+    "kind": "card",
+    "kicker": "The surprise",
+    "big": "827",
+    "title": "Chicken pho",
+    "body": "More than beef pho.\n773 g bowl, 18 g fat vs 13 g."
+   },
+   {
+    "kind": "card",
+    "kicker": "Banh mi, all three",
+    "big": "392",
+    "title": "Chicken banh mi",
+    "body": "Beef 426. Pork 437.\nAll under any pho bowl here."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 26 Dec 2026, per default portion: Beef pho 765 kcal, 879 g bowl, 56.6 g protein, 12.9 g fat (F05060012, lab 2026); Chicken pho 827, 773 g, 17.8 g fat (F05060030, lab 2026); Beef banh mi 426, 224 g (F05020004); Chicken banh mi 392, 212 g (F05020022); Pork banh mi 437, 208 g (F05020084) (lab 2018). Our sum: 765 - 426 = 339."
+   }
+  ]
+ },
+ "03-carrot-cake-guess-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/carrot-cake.png",
+    "kicker": "Guess the calories",
+    "title": "Black or white carrot cake?",
+    "foot": "App: fried carrot cake 500, Rasa estimate. Slides: HPB SG FoodID."
+   },
+   {
+    "kind": "card",
+    "kicker": "Black",
+    "big": "586",
+    "title": "1 plate (331 g)",
+    "body": "Fried with egg and sweet dark sauce.\n17 g sugar."
+   },
+   {
+    "kind": "card",
+    "kicker": "White",
+    "big": "462",
+    "title": "1 plate (321 g)",
+    "body": "Fried with egg and preserved radish.\nUnder 1 g sugar.",
+    "big_color": "green"
+   },
+   {
+    "kind": "card",
+    "kicker": "The difference",
+    "big": "124",
+    "title": "Calories apart",
+    "body": "Black: 17 g sugar. White: under 1 g.\nThe plates are within 10 g of each other."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 26 Dec 2026, per default portion (lab analysis 2025): Fried carrot cake (black) 586 kcal, 331 g plate, 17.4 g sugar, 26.8 g fat (F05100054); Fried carrot cake (white) 462 kcal, 321 g plate, 0.6 g sugar, 23.1 g fat (F05100055). Our sum: 586 - 462 = 124."
+   }
+  ]
+ }
+}
