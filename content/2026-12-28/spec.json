@@ -1,0 +1,30 @@
+{
+ "01-thai-milk-tea-guess-SG-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/thai-milk-tea.png", "kicker": "Guess the calories", "title": "One cup of Thai milk tea?", "foot": "App: Thai milk tea 300, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Thai milk tea", "big": "276", "title": "1 regular cup (400 ml)", "body": "42 g sugar.\nMost of the calories are the sugar."},
+   {"kind": "card", "kicker": "Thai green milk tea", "big": "238", "title": "1 medium cup (517 ml)", "body": "39 g sugar.\nA bigger cup, slightly fewer calories."},
+   {"kind": "card", "kicker": "The swap", "big": "0", "title": "Thai black tea, no sugar", "body": "Per 200 ml cup.\nSame tea. No milk, no sugar.", "big_color": "green"},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 27 Dec 2026, per default portion: Thai milk tea 276 kcal, 400 ml regular cup, 42.4 g sugar (D09020078, derived 2026); Thai green milk tea 238 kcal, 517 ml medium cup, 39.3 g sugar (D09020077, lab 2018); Thai black tea (no sugar) 0 kcal, 200 ml cup (D09020076, NIP 2025). Cup sizes differ."}
+  ]
+ },
+ "02-tom-yum-red-vs-clear-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/tom-yum.png", "kicker": "This vs that", "title": "Red or clear tom yum?", "foot": "App: tom yum soup 200, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Red (with coconut milk)", "big": "362", "title": "1 bowl seafood tom yum (541 g)", "body": "17 g fat.\nThe coconut milk broth adds up."},
+   {"kind": "card", "kicker": "Clear", "big": "207", "title": "1 bowl seafood tom yum (546 g)", "body": "5 g fat.\n155 less than the red bowl.", "big_color": "green"},
+   {"kind": "card", "kicker": "Add noodles", "big": "613", "title": "Seafood tom yum ban mian (soup)", "body": "A 1,057 g bowl.\nThe noodles make it a full meal."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 27 Dec 2026, per default portion: Seafood tom yum soup (red) 362 kcal, 541 g bowl, 17.0 g fat (F03060029, lab 2023); Seafood tom yum soup (clear) 207 kcal, 546 g bowl, 5.3 g fat (F03060028, lab 2023); Seafood tom yum ban mian (soup) 613 kcal, 1,057 g bowl (F05060113, lab 2018). Our sum: 362 - 207 = 155."}
+  ]
+ },
+ "03-thosai-ranked-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/thosai-plain.png", "kicker": "Rank these: thosai", "title": "Plain thosai heavier than cheese thosai?", "foot": "App: thosai plain 180, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Lightest", "big": "153", "title": "Paper thosai (50 g)", "body": "Thin and crispy.\nRawa thosai 204 (85 g).", "big_color": "green"},
+   {"kind": "card", "kicker": "Middle", "big": "342", "title": "Egg thosai (146 g)", "body": "Cheese thosai 348 (130 g)."},
+   {"kind": "card", "kicker": "Heavier", "big": "393", "title": "Plain thosai (156 g)", "body": "Ghee thosai 373 (108 g).\nThe plain piece weighed the most."},
+   {"kind": "card", "kicker": "Heaviest", "big": "420", "title": "Masala thosai (271 g)", "body": "Filled with spiced potato.\nDhal curry on the side: 93 a scoop."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 27 Dec 2026, per piece as weighed: Paper thosai 153 kcal, 50 g (F05010007, lab 2010); Rawa thosai 204, 85 g (F05010008, lab 2010); Thosai (egg) 342, 146 g (F05010011); Thosai (cheese) 348, 130 g (F05010010); Thosai (ghee) 373, 108 g (F05010012) (lab 2023); Thosai 393, 156 g (F05010009); Masala thosai 420, 271 g (F05010005) (lab 2025); Dhal curry 93 kcal per 100 g scoop (F09010009, lab 2025). Piece sizes differ by stall."}
+  ]
+ }
+}

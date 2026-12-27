@@ -1,0 +1,3 @@
+[{"query": "thai milk", "dish": "Thai milk tea", "mods": [], "out": "assets/app/thai-milk-tea.png"},
+ {"query": "tom yum", "dish": "Tom yum soup", "mods": [], "out": "assets/app/tom-yum.png"},
+ {"query": "thosai", "dish": "Thosai, plain", "mods": [], "out": "assets/app/thosai-plain.png"}]
