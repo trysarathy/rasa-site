@@ -212,3 +212,16 @@ Buffer drafts made 2026-12-26 run (folder content/2026-12-27):
 - New source: Kura Sushi USA nutrition PDF (kurasushi.com/menu/nutrition links the latest PDF; pdftotext -layout reads it cleanly). Values are per menu item; the PDF does not say plate = 2 pieces (single pieces are marked [1PC]). Also has desserts (taiyaki ice cream 450, vanilla ice cream 310) and drinks.
 - Unused, for later: SG FoodID seafood tom yum red 362 (541 g) vs clear 207 (546 g); Thai milk tea 276 (400 ml, 42 g sugar); seafood tom yum ban mian soup 613 (1,057 g).
 - App data to check: app pho bo 450 (1 large bowl, Estimate) vs SG FoodID beef pho 765 (879 g); app banh mi 500 vs SG FoodID 392-437; app fried carrot cake 500 vs black 586 / white 462 (app has no black/white option); app tom yum 200 vs clear 207 / red 362.
+
+| 2026-12-28 (drafts) | 01-thai-milk-tea-guess-SG-US | Guess the calories: Thai milk tea 276 (400 ml, 42 g sugar), Thai green milk tea 238 (517 ml, 39 g sugar), Thai black tea no sugar 0 (200 ml) (slide 1 app shot of Thai milk tea 300, Rasa estimate) | HPB SG FoodID D09020078 (derived 2026), D09020077 (lab 2018), D09020076 (NIP 2025), opened 2026-12-27 |
+| 2026-12-28 (drafts) | 02-tom-yum-red-vs-clear-SG | This vs that: seafood tom yum red 362 (541 g, 17 g fat) vs clear 207 (546 g, 5 g fat), -155; seafood tom yum ban mian soup 613 (1,057 g) (slide 1 app shot of tom yum soup 200, Rasa estimate) | HPB SG FoodID F03060029, F03060028 (lab 2023), F05060113 (lab 2018), opened 2026-12-27 |
+| 2026-12-28 (drafts) | 03-thosai-ranked-SG | Rank these: paper thosai 153 (50 g), rawa 204 (85 g), egg 342 (146 g), cheese 348 (130 g), ghee 373 (108 g), plain 393 (156 g), masala 420 (271 g); dhal curry 93 per 100 g scoop (slide 1 app shot of thosai plain 180, Rasa estimate) | HPB SG FoodID F05010007/08 (lab 2010), F05010011/10/12 (lab 2023), F05010009/05, F09010009 (lab 2025), opened 2026-12-27 |
+
+Buffer drafts made 2026-12-27 run (folder content/2026-12-28):
+- TikTok: thai milk tea 6b310872099bea9d0302e60a, tom yum 6b310872099bea9d0302e60b, thosai 6b310872e1a66c0620c00596
+- YouTube Shorts: thai milk tea 6b310873099bea9d0302e667, tom yum 6b3108733e18cd5004ac903c
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (Guess the calories, This vs that, Rank these).
+- Note: nothing has posted since 12-11. Buffer now holds about 90 Rasa drafts, nothing scheduled.
+- Source notes: SG FoodID thosai pieces vary a lot in weight (paper 50 g to masala 271 g), so the plain thosai (156 g) out-ranks egg/cheese/ghee; the slides show grams. Thai drinks have different cup sizes (200 / 400 / 517 ml); the slides say so. Teh tarik in SG FoodID is a 150 ml small cup, 72 kcal (D09020075), unused.
+- App data to check: app thosai plain 180 (Estimate) vs SG FoodID 393 (156 g); app Thai milk tea 300 vs 276 (400 ml); app tom yum 200 (no red/clear option) vs red 362 / clear 207.

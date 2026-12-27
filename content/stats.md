@@ -1,12 +1,12 @@
 # Post stats
 
-Buffer metrics refreshed 2026-12-26 evening run (TikTok metrics as of 2026-12-25 14:57 UTC, YouTube 2026-12-26 01:21 UTC). Nothing sent in the last 7 days (last Rasa post 2026-12-11). No change since last run: TikTok 164 / 143 / 138 / 151 views, avg watch 2.73 / 1.43 / 1.67 / 2.64 s; YouTube 19 / 8 / 3.
+Buffer metrics refreshed 2026-12-27 evening run (TikTok metrics as of 2026-12-26 13:58 UTC, YouTube 2026-12-27 06:13 UTC). Nothing sent in the last 7 days (last Rasa post 2026-12-11). TikTok 164 / 143 / 138 / 151 views, avg watch 2.73 / 1.43 / 1.66 / 2.64 s (hawker 1.67 -> 1.66); YouTube 19 / 8 / 3.
 
 | date | set | format | TikTok views | avg watch (s) | YouTube views | X impressions |
 |---|---|---|---|---|---|---|
 | 2026-12-10 | kopi-order | text slides | 164 | 2.73 | 19 | 1 (build-in-public tweet) |
 | 2026-12-11 | panda-express | text slides | 143 | 1.43 | 8 | - |
-| 2026-12-11 | hawker-heavyweights | text slides | 138 | 1.67 | 3 | - |
+| 2026-12-11 | hawker-heavyweights | text slides | 138 | 1.66 | 3 | - |
 | 2026-12-11 | bubble-tea | text slides, question caption | 151 | 2.64 | - (YouTube refused: daily posting limit) | - |
 | 2026-12-12 | (nothing posted: drafts waiting for approval) | | | | | |
 | 2026-12-13 | (nothing posted: 21 drafts waiting for approval) | | | | | |
@@ -23,6 +23,7 @@ Buffer metrics refreshed 2026-12-26 evening run (TikTok metrics as of 2026-12-25
 | 2026-12-24 | (nothing posted: about 70 drafts waiting before tonight's 5) | | | | | |
 | 2026-12-25 | (nothing posted: about 75 drafts waiting before tonight's 5) | | | | | |
 | 2026-12-26 | (nothing posted: about 80 drafts waiting before tonight's 5) | | | | | |
+| 2026-12-27 | (nothing posted: about 85 drafts waiting before tonight's 5) | | | | | |
 
 Best average watch time so far: kopi order (2.73 s as of 12-25), then bubble tea (2.64 s; it read 3.04 s on 12-12). No post is over 3 s. Worst: Panda Express (1.43 s).
 No app-screenshot slide-1 set has been posted yet, so the new format is still untested.
