@@ -1,0 +1,31 @@
+{
+ "01-jollibee-rice-plates-ranked-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/plain-rice.png", "kicker": "Rank these: Jollibee", "title": "Jollibee rice plates, lightest to heaviest.", "foot": "App: plain rice 200, Rasa estimate. Slides: Jollibee USA nutrition PDF."},
+   {"kind": "card", "kicker": "Lightest", "big": "570", "title": "2 pcs Burgersteak with rice (422 g)", "body": "Rice alone: steamed 190 (198 g),\ngarlic rice 237 (233 g).", "big_color": "green"},
+   {"kind": "card", "kicker": "Middle", "big": "687", "title": "Longanisa Rice Meal (393 g)", "body": "Breakfast menu.\n1,748 mg sodium."},
+   {"kind": "card", "kicker": "Heavier", "big": "750", "title": "3 pcs Burgersteak with rice (505 g)", "body": "One more patty: +180."},
+   {"kind": "card", "kicker": "Heaviest", "big": "932", "title": "2 pcs Chickenjoy Breakfast Rice Meal", "body": "59 g protein.\nTwo pieces of fried chicken plus rice."},
+   {"cta": true, "foot": "Source: Nutrition Information for Jollibee USA Standard Menu Items (PDF linked from jollibeefoods.com/nutrition), current as of 1 Oct 2026, opened 28 Dec 2026: 2 pcs Burgersteak with Rice 570 cal (422 g); Steamed Rice 190 (198 g); Garlic Rice Side 237 (233 g); Longanisa Rice Meal 687 (393 g, 1,748 mg sodium); 3 pcs Burgersteak with Rice 750 (505 g); 2 pcs Chickenjoy Breakfast Rice Meal 932 (59 g protein). Our sum: 750 - 570 = 180. US menu."}
+  ]
+ },
+ "02-wanton-dry-vs-soup-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/wanton-mee.png", "kicker": "This vs that", "title": "Dry or soup: which is lighter?", "foot": "App: wanton mee 410, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Wanton noodles, dry", "big": "625", "title": "1 bowl (388 g)", "body": "21 g fat.\nTossed in sauce and lard."},
+   {"kind": "card", "kicker": "Wanton noodles, soup", "big": "631", "title": "1 bowl (678 g)", "body": "6 more than dry. Basically a tie.\nBut 2,895 mg sodium vs 1,564 mg."},
+   {"kind": "card", "kicker": "Bak kut teh, dry", "big": "677", "title": "1 bowl (282 g)", "body": "42 g fat.\nBraised in dark soy sauce."},
+   {"kind": "card", "kicker": "Bak kut teh, soup", "big": "217", "title": "1 bowl (574 g)", "body": "460 less than dry.\nHere soup really is lighter.", "big_color": "green"},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 28 Dec 2026, per default portion: Wanton noodles (dry) 625 kcal, 388 g, 21.3 g fat, 1,564 mg sodium (F05060134, lab 2025); Wanton noodles (soup) 631 kcal, 678 g, 2,895 mg sodium (F05060135, lab 2025); Bak kut teh (dry) 677 kcal, 282 g, 41.9 g fat (F06100002, lab 2023); Bak kut teh (soup) 217 kcal, 574 g (F06100003, lab 2025). Our sums: 631 - 625 = 6; 677 - 217 = 460. Bak kut teh without rice."}
+  ]
+ },
+ "03-lor-mee-guess-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/lor-mee.png", "kicker": "Guess the calories", "title": "Guess: one bowl of lor mee?", "foot": "App: lor mee 600, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Lor mee", "big": "666", "title": "1 bowl (716 g)", "body": "Noodles, meat, egg and fishcake\nin thick dark gravy."},
+   {"kind": "card", "kicker": "The gravy alone", "big": "157", "title": "1 bowl of lor mee gravy (328 g)", "body": "Plus 1,348 mg sodium.\nThe whole bowl: 3,444 mg."},
+   {"kind": "card", "kicker": "Another option", "big": "604", "title": "Kolo mee, dry (318 g)", "body": "Sarawak-style noodles in shallot oil.\nA smaller bowl, close in calories."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 28 Dec 2026, per default portion: Lor mee 666 kcal, 716 g bowl, 3,444 mg sodium (F05060075, lab 2025); Lor mee gravy 157 kcal, 328 g, 1,348 mg sodium (F10040010, lab 2025); Kolo mee 604 kcal, 318 g bowl (F05060069, lab 2023)."}
+  ]
+ }
+}
