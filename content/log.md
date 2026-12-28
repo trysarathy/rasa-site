@@ -225,3 +225,16 @@ Buffer drafts made 2026-12-27 run (folder content/2026-12-28):
 - Note: nothing has posted since 12-11. Buffer now holds about 90 Rasa drafts, nothing scheduled.
 - Source notes: SG FoodID thosai pieces vary a lot in weight (paper 50 g to masala 271 g), so the plain thosai (156 g) out-ranks egg/cheese/ghee; the slides show grams. Thai drinks have different cup sizes (200 / 400 / 517 ml); the slides say so. Teh tarik in SG FoodID is a 150 ml small cup, 72 kcal (D09020075), unused.
 - App data to check: app thosai plain 180 (Estimate) vs SG FoodID 393 (156 g); app Thai milk tea 300 vs 276 (400 ml); app tom yum 200 (no red/clear option) vs red 362 / clear 207.
+
+| 2026-12-29 (drafts) | 01-jollibee-rice-plates-ranked-US | Rank these: Jollibee 2 pcs Burgersteak with rice 570 (422 g), Longanisa Rice Meal 687 (393 g), 3 pcs Burgersteak with rice 750 (505 g, +180), 2 pcs Chickenjoy Breakfast Rice Meal 932; steamed rice 190 (198 g), garlic rice 237 (233 g) (slide 1 app shot of plain rice 200, Rasa estimate) | Jollibee USA Nutrition Information PDF, current as of 1 Oct 2026, linked from jollibeefoods.com/nutrition, opened 2026-12-28 |
+| 2026-12-29 (drafts) | 02-wanton-dry-vs-soup-SG | This vs that: wanton noodles dry 625 (388 g) vs soup 631 (678 g; sodium 2,895 vs 1,564 mg); bak kut teh dry 677 (282 g) vs soup 217 (574 g, -460) (slide 1 app shot of wanton mee 410, Rasa estimate) | HPB SG FoodID F05060134, F05060135 (lab 2025), F06100002 (lab 2023), F06100003 (lab 2025), opened 2026-12-28 |
+| 2026-12-29 (drafts) | 03-lor-mee-guess-SG | Guess the calories: lor mee 666 (716 g, 3,444 mg sodium); lor mee gravy alone 157 (328 g, 1,348 mg sodium); kolo mee 604 (318 g) (slide 1 app shot of lor mee 600, Rasa estimate) | HPB SG FoodID F05060075, F10040010 (lab 2025), F05060069 (lab 2023), opened 2026-12-28 |
+
+Buffer drafts made 2026-12-28 run (folder content/2026-12-29):
+- TikTok: jollibee 6b3259f7f6a868c2c934ce42, wanton 6b3259f7d281bb90e85f544b, lor mee 6b3259f820fdbc280007f1be
+- YouTube Shorts: jollibee 6b3259f820fdbc280007f1c1, wanton 6b3259f968f15583ca2d6dc2
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (Rank these, This vs that, Guess the calories).
+- Note: nothing has posted since 12-11. Buffer now holds about 95 Rasa drafts, nothing scheduled.
+- Source notes: SG FoodID bak kut teh (soup) now reads 217 kcal / 574 g (lab 2025); the 12-26 note had 258, so the record was updated. Jollibee breakfast rice meals are a breakfast-menu item.
+- App data to check: app wanton mee 410 (dry, Estimate) vs SG FoodID 625; the app's "Soup, not dry -70" chip contradicts SG FoodID (soup 631, +6 vs dry). App lor mee 600 vs 666. App has no bak kut teh, kolo mee or Jollibee items.
