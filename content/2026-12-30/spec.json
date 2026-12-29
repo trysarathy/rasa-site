@@ -1,0 +1,30 @@
+{
+ "01-bonchon-korean-plates-ranked-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/bibimbap.png", "kicker": "Rank these: Bonchon", "title": "Bonchon Korean plates, lightest to heaviest.", "foot": "App: bibimbap 600, Rasa estimate. Slides: Bonchon nutrition PDF."},
+   {"kind": "card", "kicker": "Lightest", "big": "785", "title": "Bibimbap (21.5 oz)", "body": "No protein added.\nWith soy garlic chicken: 919.", "big_color": "green"},
+   {"kind": "card", "kicker": "Middle", "big": "887", "title": "Japchae (15.3 oz)", "body": "Glass noodles, the smallest plate.\n2,322 mg sodium."},
+   {"kind": "card", "kicker": "Heavier", "big": "980", "title": "Tteokbokki (30.4 oz)", "body": "174 g carbs.\n2,780 mg sodium."},
+   {"kind": "card", "kicker": "Heaviest", "big": "1,168", "title": "House Fried Rice (21.5 oz)", "body": "Same weight as the bibimbap.\n383 more."},
+   {"cta": true, "foot": "Source: Bonchon Nutrition Facts PDF, July 2026, linked from us.bonchon.com/downloads/nutritional-information, opened 29 Dec 2026: Bibimbap 785 kcal (21.5 oz); + Soy Garlic Chicken 919 (26.4 oz); Japchae 887 (15.3 oz, 2,322 mg sodium); Tteokbokki 980 (30.4 oz, 174 g carbs, 2,780 mg sodium); House Fried Rice 1,168 (21.5 oz). Our sum: 1,168 - 785 = 383. US menu."}
+  ]
+ },
+ "02-dhal-vs-makhani-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/dal.png", "kicker": "This vs that", "title": "Dhal or makhani dal: which is lighter?", "foot": "App: dal 220, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Dhal curry", "big": "93", "title": "1 scoop (100 g)", "body": "Lentils stewed in chilli and spices.\n5 g fat.", "big_color": "green"},
+   {"kind": "card", "kicker": "Makhani dal", "big": "174", "title": "1 scoop (100 g)", "body": "Black gram and kidney beans,\nbraised rich. 81 more per scoop."},
+   {"kind": "card", "kicker": "Dhansak", "big": "101", "title": "1 scoop (100 g)", "body": "Lentils with vegetables and meat.\nClose to plain dhal."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 29 Dec 2026, per 1 serving-spoon scoop (100 g): Dhal curry 93 kcal, 5.0 g fat (F09010009, lab 2025); Makhani dal 174 kcal (F09010011, lab 2010); Dhansak 101 kcal (F06060004, lab 2010). Our sum: 174 - 93 = 81."}
+  ]
+ },
+ "03-chapati-guess-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/roti-chapati.png", "kicker": "Guess the calories", "title": "Guess: one chapati from the stall?", "foot": "App: roti / chapati 110, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Chapati", "big": "434", "title": "1 piece (133 g)", "body": "Pan-fried, 14 g fat.\nA big stall piece, not a home roti."},
+   {"kind": "card", "kicker": "Plain naan", "big": "232", "title": "1 piece (77 g)", "body": "Butter naan: 380 (117 g).\nCheese naan: 370 (122 g).", "big_color": "green"},
+   {"kind": "card", "kicker": "Plain prata", "big": "246", "title": "1 piece (71 g)", "body": "Aloo paratha: 377 (167 g).\nCheck the size, not just the name."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 29 Dec 2026, per piece: Chapati 434 kcal, 133 g, 14.1 g fat (F05030004, lab 2025); Plain naan 232, 77 g (F05030007, lab 2023); Naan (butter) 380, 117 g (F05020070, lab 2023); Naan (cheese) 370, 122 g (F05020071, lab 2023); Plain prata 246, 71 g (F05030010, lab 2025); Aloo paratha 377, 167 g (F05020001, lab 2023)."}
+  ]
+ }
+}
