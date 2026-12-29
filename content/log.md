@@ -238,3 +238,16 @@ Buffer drafts made 2026-12-28 run (folder content/2026-12-29):
 - Note: nothing has posted since 12-11. Buffer now holds about 95 Rasa drafts, nothing scheduled.
 - Source notes: SG FoodID bak kut teh (soup) now reads 217 kcal / 574 g (lab 2025); the 12-26 note had 258, so the record was updated. Jollibee breakfast rice meals are a breakfast-menu item.
 - App data to check: app wanton mee 410 (dry, Estimate) vs SG FoodID 625; the app's "Soup, not dry -70" chip contradicts SG FoodID (soup 631, +6 vs dry). App lor mee 600 vs 666. App has no bak kut teh, kolo mee or Jollibee items.
+
+| 2026-12-30 (drafts) | 01-bonchon-korean-plates-ranked-US | Rank these: Bonchon bibimbap 785 (21.5 oz; + soy garlic chicken 919), japchae 887 (15.3 oz), tteokbokki 980 (30.4 oz), house fried rice 1,168 (21.5 oz, +383) (slide 1 app shot of bibimbap 600, Rasa estimate) | Bonchon Nutrition Facts PDF, July 2026, linked from us.bonchon.com/downloads/nutritional-information, opened 2026-12-29 |
+| 2026-12-30 (drafts) | 02-dhal-vs-makhani-SG | This vs that: per 100 g scoop dhal curry 93 vs makhani dal 174 (+81), dhansak 101 (slide 1 app shot of dal 220, Rasa estimate) | HPB SG FoodID F09010009 (lab 2025), F09010011, F06060004 (lab 2010), opened 2026-12-29 |
+| 2026-12-30 (drafts) | 03-chapati-guess-SG | Guess the calories: chapati 434 (133 g, 14 g fat); plain naan 232 (77 g), butter naan 380 (117 g), cheese naan 370 (122 g), plain prata 246 (71 g), aloo paratha 377 (167 g) (slide 1 app shot of roti / chapati 110, Rasa estimate) | HPB SG FoodID F05030004, F05030010 (lab 2025), F05030007, F05020070/71, F05020001 (lab 2023), opened 2026-12-29 |
+
+Buffer drafts made 2026-12-29 run (folder content/2026-12-30):
+- TikTok: bonchon 6b33acd2131484acaef5c07a, dhal 6b33acd32a68e87cc651713e, chapati 6b33acd3f825697b223a9e3a
+- YouTube Shorts: bonchon 6b33acd3131484acaef5c07d, chapati 6b33acd42a68e87cc6517140
+- X: none (X channel is Clearline only).
+- Inbox: both Drive folders empty again; formats from the starting bank (Rank these, This vs that, Guess the calories).
+- Note: nothing has posted since 12-11. Buffer now holds about 100 Rasa drafts, nothing scheduled.
+- Source notes: Bonchon July 2026 PDF also lists tofu bibimbap 800, bulgogi bibimbap 949, chicken katsu 1,319, potstickers 744 (soy garlic), steamed rice 398 (8 oz). SG FoodID stall chapati is a big 133 g piece (434 kcal), heavier than butter naan; the idli record (328 kcal, 269 g "1 piece") seems to include sambar, so it was not used.
+- App data to check: app roti / chapati 110 (Estimate) vs SG FoodID chapati 434 (133 g); app dal 220 per 200 g vs SG FoodID dhal 93 per 100 g (186 per 200 g); app bibimbap 600 vs SG FoodID chicken bibimbap 632 (475 g) / Bonchon 785. App has no naan (plain), makhani dal or japchae.
