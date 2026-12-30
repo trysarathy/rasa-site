@@ -1,0 +1,3 @@
+[{"query": "orange chicken", "dish": "Orange chicken (takeout entrée)", "mods": [], "out": "assets/app/orange-chicken.png"},
+ {"query": "paneer", "dish": "Paneer butter masala", "mods": [], "out": "assets/app/paneer-butter-masala.png"},
+ {"query": "chole", "dish": "Chole bhature", "mods": [], "out": "assets/app/chole-bhature.png"}]

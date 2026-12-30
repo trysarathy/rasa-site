@@ -1,0 +1,30 @@
+{
+ "01-pf-changs-chicken-ranked-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/orange-chicken.png", "kicker": "Rank these: P.F. Chang's", "title": "P.F. Chang's chicken: 480 to 1,380.", "foot": "App: orange chicken 490, Rasa estimate. Slides: P.F. Chang's PDF."},
+   {"kind": "card", "kicker": "Lightest", "big": "480", "title": "Chicken with Broccoli", "body": "Full-size entrée.\nRice not included.", "big_color": "green"},
+   {"kind": "card", "kicker": "Middle", "big": "980", "title": "Sesame Chicken", "body": "Kung Pao Chicken: 1,040.\nChang's Spicy Chicken: 1,060."},
+   {"kind": "card", "kicker": "Heavier", "big": "1,260", "title": "Orange Chicken", "body": "74 g fat.\nLunch size: 680."},
+   {"kind": "card", "kicker": "Heaviest", "big": "1,380", "title": "Crispy Honey Chicken", "body": "900 more than the broccoli plate.\nWhite rice (6 oz) adds 220."},
+   {"cta": true, "foot": "Source: P.F. Chang's Menu Nutrition PDF, revised October 2026, linked from pfchangs.com/nutrition, opened 30 Dec 2026. Main entrées, traditional size, values do not include rice: Chicken with Broccoli 480 cal; Sesame Chicken 980; Kung Pao Chicken 1,040; Chang's Spicy Chicken 1,060; Orange Chicken 1,260 (74 g fat); Crispy Honey Chicken 1,380. Lunch special Orange Chicken 680. White rice, individual serving (6 oz) 220. Our sum: 1,380 - 480 = 900. US menu."}
+  ]
+ },
+ "02-palak-vs-butter-paneer-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/paneer-butter-masala.png", "kicker": "This vs that", "title": "Palak paneer vs paneer butter masala?", "foot": "App: paneer butter masala 520, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Palak paneer", "big": "804", "title": "1 bowl (408 g)", "body": "Spinach curry with paneer.\n71 g fat.", "big_color": "green"},
+   {"kind": "card", "kicker": "Paneer butter masala", "big": "933", "title": "1 bowl (428 g)", "body": "Creamy tomato gravy.\n80 g fat. 129 more per bowl."},
+   {"kind": "card", "kicker": "Want it lighter?", "big": "99", "title": "Chana masala, 1 scoop (100 g)", "body": "Chickpeas in spiced gravy.\nShare the paneer, add a scoop of this.", "big_color": "green"},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 30 Dec 2026: Palak paneer 804 kcal, 71.4 g fat, 1 bowl 408 g (F01040001, lab 2023); Paneer butter masala 933 kcal, 80.3 g fat, 1 bowl 428 g (F01040002, lab 2023); Chana masala 99 kcal per serving-spoon scoop, 100 g (F09010006, lab 2026). Our sum: 933 - 804 = 129."}
+  ]
+ },
+ "03-bhatura-guess-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/chole-bhature.png", "kicker": "Guess the calories", "title": "Guess: one bhatura?", "foot": "App: chole bhature 900, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Bhatura", "big": "418", "title": "1 piece (113 g)", "body": "Deep-fried, puffed bread.\n23.5 g fat."},
+   {"kind": "card", "kicker": "The usual pair", "big": "836", "title": "2 bhatura", "body": "Before the chickpeas.\nChana masala: 99 per scoop (100 g)."},
+   {"kind": "card", "kicker": "Swap the bread", "big": "232", "title": "Plain naan (77 g)", "body": "Plain prata: 246 (71 g).\nSame chana, lighter bread.", "big_color": "green"},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 30 Dec 2026: Bhatura 418 kcal, 23.5 g fat, 1 piece 113 g (F05020009, lab 2010); Chana masala 99 kcal per 100 g scoop (F09010006, lab 2026); Plain naan 232 kcal, 77 g (F05030007, lab 2023); Plain prata 246 kcal, 71 g (F05030010, lab 2025). Our sum: 2 x 418 = 836."}
+  ]
+ }
+}
