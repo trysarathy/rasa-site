@@ -1,0 +1,129 @@
+{
+ "01-bibibop-bowl-decoded-US": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/bibimbap.png",
+    "kicker": "Your order, decoded: Bibibop",
+    "title": "Same bowl: 1,020 or 580?",
+    "foot": "App: bibimbap 600, Rasa estimate. Slides: BIBIBOP nutrition PDF."
+   },
+   {
+    "kind": "card",
+    "kicker": "The usual build",
+    "big": "1,020",
+    "title": "White rice, chicken, yum yum",
+    "body": "Rice 370 + chicken 240\n+ potatoes 90 + avocado 90\n+ cheese 90 + yum yum 140."
+   },
+   {
+    "kind": "card",
+    "kicker": "Swap the base",
+    "big": "-325",
+    "title": "Crispy romaine: 45",
+    "body": "Instead of white rice (370, 10 oz).\nPurple rice is 350.",
+    "big_color": "green"
+   },
+   {
+    "kind": "card",
+    "kicker": "Swap the sauce",
+    "big": "-115",
+    "title": "Spicy sriracha: 25",
+    "body": "Instead of yum yum (140, 1 fl oz).\nSame chicken, same toppings.",
+    "big_color": "green"
+   },
+   {
+    "kind": "card",
+    "kicker": "Same toppings",
+    "big": "580",
+    "title": "Romaine, chicken, sriracha",
+    "body": "440 less than the usual build.\nSurprise: tofu (260) is more than chicken (240).",
+    "big_color": "green"
+   },
+   {
+    "cta": true,
+    "foot": "Source: BIBIBOP Nutrition PDF, updated 8.19.26, linked from bibibop.com/nutrition, opened 31 Dec 2026. Original-sized bowl portions: White Rice (10 oz) 370 cal; Crispy Romaine (4 oz) 45; Purple Rice (10 oz) 350; Chicken (5 oz) 240; Tofu (5 oz) 260; Potatoes (3 oz) 90; Avocado (1.5 oz) 90; Cheese (0.88 oz) 90; Yum Yum (1 fl oz) 140; Spicy Sriracha (1 fl oz) 25. Our sums: 370+240+90+90+90+140 = 1,020; 45+240+90+90+90+25 = 580; difference 440. US menu."
+   }
+  ]
+ },
+ "02-prata-ranked-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/prata-egg.png",
+    "kicker": "Rank these: prata",
+    "title": "Prata: 246 to 895.",
+    "foot": "App: roti prata egg 280, Rasa estimate. Slides: HPB SG FoodID."
+   },
+   {
+    "kind": "card",
+    "kicker": "Lightest",
+    "big": "246",
+    "title": "Plain prata (71 g)",
+    "body": "1 piece, no curry.",
+    "big_color": "green"
+   },
+   {
+    "kind": "card",
+    "kicker": "Middle",
+    "big": "317",
+    "title": "Egg prata (119 g)",
+    "body": "Paper prata, condensed milk: 299.\nEgg onion prata: 389 (177 g)."
+   },
+   {
+    "kind": "card",
+    "kicker": "Heaviest",
+    "big": "895",
+    "title": "Cheese prata bomb (358 g)",
+    "body": "51 g fat.\nMore than 3 plain pratas."
+   },
+   {
+    "kind": "card",
+    "kicker": "Watch the curry",
+    "big": "990",
+    "title": "2 plain prata with curry (535 g)",
+    "body": "The 2 pratas alone: 492.\nDip it, don't drown it."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 31 Dec 2026: Plain prata 246 kcal, 71 g (F05030010, lab 2025); Prata (egg) 317 kcal, 119 g (F05020090, lab 2025); Paper prata (condensed milk, sugar) 299 kcal, 112 g (F05020078, lab 2023); Prata (egg, onion) 389 kcal, 177 g (F05020091, lab 2023); Prata bomb (cheese) 895 kcal, 51.2 g fat, 358 g (F05020094, lab 2018); Plain prata (2 pc, with curry) 990 kcal, 535 g set (F05020082, derived 2026). Our sums: 2 x 246 = 492; 895 / 246 = 3.6."
+   }
+  ]
+ },
+ "03-green-curry-guess-SG": {
+  "slides": [
+   {
+    "kind": "shot",
+    "image": "assets/app/green-curry.png",
+    "kicker": "Guess the calories",
+    "title": "Guess: one scoop of green curry?",
+    "foot": "App: green curry with rice 700, Rasa estimate. Slides: HPB."
+   },
+   {
+    "kind": "card",
+    "kicker": "Thai green curry (chicken)",
+    "big": "170",
+    "title": "1 scoop (100 g)",
+    "body": "13 g fat per scoop."
+   },
+   {
+    "kind": "card",
+    "kicker": "With rice",
+    "big": "430",
+    "title": "1 scoop + 1 bowl rice",
+    "body": "Cooked white rice: 260 per bowl (200 g).\nOne scoop, more veg on the side.",
+    "big_color": "green"
+   },
+   {
+    "kind": "card",
+    "kicker": "Two scoops",
+    "big": "600",
+    "title": "2 scoops + 1 bowl rice",
+    "body": "Each extra scoop adds 170."
+   },
+   {
+    "cta": true,
+    "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 31 Dec 2026: Thai green curry (chicken) 170 kcal, 13.2 g fat per serving-spoon scoop, 100 g (F11020053, lab 2010); Cooked white rice 260 kcal per bowl, 200 g (F05090006, 2025). Our sums: 170 + 260 = 430; 2 x 170 + 260 = 600."
+   }
+  ]
+ }
+}
