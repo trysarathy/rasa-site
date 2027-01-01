@@ -1,0 +1,3 @@
+[{"query": "bubble tea", "dish": "Bubble tea (milk tea, pearls)", "mods": [], "out": "assets/app/boba-default.png"},
+ {"query": "spring roll", "dish": "Fresh spring rolls", "mods": [], "out": "assets/app/fresh-spring-rolls.png"},
+ {"query": "gulab", "dish": "Gulab jamun", "mods": [], "out": "assets/app/gulab-jamun.png"}]

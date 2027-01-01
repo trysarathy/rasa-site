@@ -1,0 +1,50 @@
+{
+ "01-kung-fu-tea-decoded-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/boba-default.png", "kicker": "Your order, decoded: Kung Fu Tea",
+    "title": "Same boba: 1,016 or 419?",
+    "foot": "App: bubble tea 335, HPB figure. Slides: Kung Fu Tea 2026 calorie guide."},
+   {"kind": "card", "kicker": "The big order", "big": "1,016", "title": "Large milk tea, boba, milk cap",
+    "body": "Black milk tea, 100% sugar: 447\n+ boba 299 + milk cap 270.\nAll large size."},
+   {"kind": "card", "kicker": "Skip the milk cap", "big": "-270", "title": "Now 746", "big_color": "green",
+    "body": "Milk cap (large) is almost\nas much as the boba."},
+   {"kind": "card", "kicker": "Say 30% sugar", "big": "-122", "title": "Now 624", "big_color": "green",
+    "body": "Large milk tea at 30%: 325\ninstead of 447 at 100%."},
+   {"kind": "card", "kicker": "Go medium", "big": "419", "title": "Medium, 30% sugar, boba", "big_color": "green",
+    "body": "Milk tea 220 + boba 199.\n597 less. Still boba."},
+   {"cta": true, "foot": "Source: Kung Fu Tea Calorie Information 2026 (10.16.26), linked from kungfutea.com/nutrition, opened 1 Jan 2027. Kung Fu Black Milk Tea: Large 100% sugar 447 cal, Large 30% 325, Medium 30% 220. Toppings: Boba Large 299, Medium 199; Milk Cap Large 270. Our sums: 447+299+270 = 1,016; 1,016-270 = 746; 325+299 = 624; 220+199 = 419; 1,016-419 = 597. US menu."}
+  ]
+ },
+ "02-popiah-vs-spring-roll-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/fresh-spring-rolls.png", "kicker": "This vs that",
+    "title": "Popiah or spring roll: which is lighter?",
+    "foot": "App: fresh spring rolls 180, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Popiah", "big": "208", "title": "1 whole roll (191 g)", "big_color": "green",
+    "body": "7 g fat.\nTurnip, egg, sweet sauce."},
+   {"kind": "card", "kicker": "Fried spring roll", "big": "222", "title": "1 piece (78 g)",
+    "body": "11 g fat.\nLess than half the size of a popiah,\nmore calories."},
+   {"kind": "card", "kicker": "Per 100 g", "big": "109 vs 284", "title": "Popiah vs fried spring roll",
+    "body": "Same idea, a wrap with filling.\nFrying is the difference."},
+   {"kind": "card", "kicker": "Vietnamese rolls", "big": "-179", "title": "Fresh 263 vs fried 442", "big_color": "green",
+    "body": "Fresh: 204 g, 6 g fat.\nFried: 136 g, 28 g fat."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 1 Jan 2027: Popiah 208 kcal, 7.1 g fat, 1 whole = 191 g (F05020083, lab 2025); Fried spring roll 222 kcal, 11 g fat, 1 piece = 78 g (F05020048, lab 2025); per 100 g 109 and 284; Vietnamese spring roll (fresh) 263 kcal, 6 g fat, 204 g (F14080062, lab 2018); Vietnamese spring roll (fried) 442 kcal, 28 g fat, 136 g (F14080063, lab 2018). Our sum: 442-263 = 179."}
+  ]
+ },
+ "03-indian-sweets-ranked-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/gulab-jamun.png", "kicker": "Rank these: Indian sweets",
+    "title": "Indian sweets: 40 to 359 each.",
+    "foot": "App: gulab jamun 2 pieces 300, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Lightest", "big": "40", "title": "Gulab jamun (13 g)", "big_color": "green",
+    "body": "1 small piece.\nBigger stall pieces weigh more."},
+   {"kind": "card", "kicker": "Middle", "big": "216", "title": "Laddu (53 g)",
+    "body": "Mysore pak: 250 (44 g).\nBarfi: 271 (50 g)."},
+   {"kind": "card", "kicker": "Heaviest", "big": "359", "title": "Jalebi (114 g)",
+    "body": "1 piece as sold, 31 g sugar."},
+   {"kind": "card", "kicker": "Surprise, per 100 g", "big": "569", "title": "Mysore pak is the densest",
+    "body": "Barfi 541. Laddu 407.\nJalebi 315. Gulab jamun 310.\nSmall piece, big number."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 1 Jan 2027, per piece: Gulab jamun 40 kcal, 13 g (F11100008, lab 2023; 310 per 100 g); Laddu 216 kcal, 53 g (F11100012, lab 2023; 407 per 100 g); Mysore pak 250 kcal, 44 g (F11090040, lab 2010; 569 per 100 g); Barfi 271 kcal, 50 g (F13010001, lab 2010; 541 per 100 g); Jalebi 359 kcal, 31.5 g sugar, 114 g (F11100011, lab 2010; 315 per 100 g)."}
+  ]
+ }
+}
