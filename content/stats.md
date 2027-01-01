@@ -1,6 +1,6 @@
 # Post stats
 
-Buffer metrics refreshed 2026-12-31 evening run (TikTok metrics as of 2026-12-31 09:14 UTC, YouTube 2026-12-30 23:16 UTC). Nothing sent in the last 7 days (last Rasa post 2026-12-11). TikTok 164 / 143 / 138 / 151 views, avg watch 2.73 / 1.43 / 1.66 / 2.64 s (unchanged); YouTube 19 / 8 / 3.
+Buffer metrics refreshed 2027-01-01 evening run (TikTok metrics as of 2027-01-01 08:21 UTC, YouTube 2027-01-01 05:48 UTC). Nothing sent in the last 7 days (last Rasa post 2026-12-11). TikTok 164 / 143 / 138 / 151 views, avg watch 2.73 / 1.43 / 1.66 / 2.64 s (unchanged); YouTube 19 / 8 / 3.
 
 | date | set | format | TikTok views | avg watch (s) | YouTube views | X impressions |
 |---|---|---|---|---|---|---|
@@ -28,6 +28,7 @@ Buffer metrics refreshed 2026-12-31 evening run (TikTok metrics as of 2026-12-31
 | 2026-12-29 | (nothing posted: about 95 drafts waiting before tonight's 5) | | | | | |
 | 2026-12-30 | (nothing posted: about 100 drafts waiting before tonight's 5) | | | | | |
 | 2026-12-31 | (nothing posted: about 105 drafts waiting before tonight's 5) | | | | | |
+| 2027-01-01 | (nothing posted: about 110 drafts waiting before tonight's 5) | | | | | |
 
 Best average watch time so far: kopi order (2.73 s as of 12-25), then bubble tea (2.64 s; it read 3.04 s on 12-12). No post is over 3 s. Worst: Panda Express (1.43 s).
 No app-screenshot slide-1 set has been posted yet, so the new format is still untested.
