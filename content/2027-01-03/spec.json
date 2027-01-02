@@ -1,0 +1,50 @@
+{
+ "01-teriyaki-madness-guess-US": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/fried-rice-takeout.png", "kicker": "Guess the calories: Teriyaki Madness",
+    "title": "Katsu bowl, fried rice. Guess?",
+    "foot": "App: takeout fried rice 520 (Panda Express figure)."},
+   {"kind": "card", "kicker": "Regular chicken katsu bowl", "big": "1,278", "title": "On a fried rice base",
+    "body": "Chicken katsu with sauce: 592\n+ fried rice (8 oz): 686."},
+   {"kind": "card", "kicker": "Swap 1: white rice", "big": "-391", "title": "Now 887", "big_color": "green",
+    "body": "White rice (8 oz): 295\ninstead of fried rice 686."},
+   {"kind": "card", "kicker": "Swap 2: teriyaki chicken", "big": "656", "title": "Teriyaki + white rice", "big_color": "green",
+    "body": "Chicken teriyaki: 361\ninstead of katsu 592.\n622 less than the first bowl."},
+   {"kind": "card", "kicker": "Swap 3: veggie base", "big": "481", "title": "Teriyaki on steamed veggies", "big_color": "green",
+    "body": "Steamed veggies (12 oz): 120.\nSame chicken, a lighter base."},
+   {"cta": true, "foot": "Source: Teriyaki Madness Nutritional Summaries (2025-05-20 PDF), linked from teriyakimadness.com/nutritionals, opened 2 Jan 2027. Regular bowl: Chicken Katsu 592 cal (6 oz chicken, 2 oz katsu sauce); Chicken Teriyaki 361 (6 oz, 1 oz thick sauce); Fried Rice 686 (8 oz); White Rice 295 (8 oz); Steamed Veggies base 120 (12 oz). Our sums: 592+686 = 1,278; 592+295 = 887; 361+295 = 656; 361+120 = 481. US menu."}
+  ]
+ },
+ "02-yong-tau-foo-laksa-vs-clear-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/yong-tau-foo.png", "kicker": "This vs that",
+    "title": "Yong tau foo: laksa or clear soup?",
+    "foot": "App: yong tau foo 6 pieces 350, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "7 pieces, mixed, laksa", "big": "821", "title": "1 bowl (797 g)",
+    "body": "57 g fat.\nBoiled and fried pieces\nin laksa broth."},
+   {"kind": "card", "kicker": "7 pieces, mixed, clear soup", "big": "578", "title": "1 bowl (771 g)", "big_color": "green",
+    "body": "Same mix of pieces.\n243 less, just from the broth."},
+   {"kind": "card", "kicker": "In laksa: boiled vs fried", "big": "742 vs 904", "title": "7 boiled or 7 fried pieces",
+    "body": "Pick boiled: 162 less.\n51 g vs 63 g fat."},
+   {"kind": "card", "kicker": "With rice or thick beehoon", "big": "835 vs 1,077", "title": "Clear soup vs laksa",
+    "body": "With a carb, laksa\nstill adds 242."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 2 Jan 2027, 1 bowl: Yong tau foo (laksa, 7 pieces, mixed) 821 kcal, 56.6 g fat, 797 g (F08010067, derived 2026); (clear soup, 7 pieces, mixed) 578 kcal, 771 g (F08010063, derived 2026); (laksa, 7 pieces, boiled) 742 kcal, 50.8 g fat, 815 g (F08010065, lab 2023); (laksa, 7 pieces, fried) 904 kcal, 62.5 g fat, 779 g (F08010066, lab 2023); (clear soup, with rice/noodles) 835, 971 g (F08010064); (laksa, with rice/noodles) 1,077, 997 g (F08010068, derived 2026). Our sums: 821-578 = 243; 904-742 = 162; 1,077-835 = 242."}
+  ]
+ },
+ "03-fish-soup-ranked-SG": {
+  "slides": [
+   {"kind": "shot", "image": "assets/app/fishball-noodle-soup.png", "kicker": "Rank these: fish soup",
+    "title": "Fish soup: 151 or 317?",
+    "foot": "App: fishball noodles (soup) 360, Rasa estimate. Slides: HPB SG FoodID."},
+   {"kind": "card", "kicker": "Lightest", "big": "151", "title": "Sliced fish soup, no milk", "big_color": "green",
+    "body": "1 bowl (561 g), 6 g fat.\nWith milk: 170 (500 g)."},
+   {"kind": "card", "kicker": "Middle", "big": "199", "title": "Double fish soup, no milk",
+    "body": "1 bowl (552 g).\nSliced fish plus fried fish."},
+   {"kind": "card", "kicker": "Heaviest", "big": "317", "title": "Fried fish soup, with milk",
+    "body": "1 bowl (598 g), 28 g fat.\nNo milk: 250 (543 g)."},
+   {"kind": "card", "kicker": "Add beehoon", "big": "454 vs 619", "title": "Sliced, no milk vs fried, with milk",
+    "body": "Both with beehoon.\n165 apart."},
+   {"cta": true, "foot": "Source: Health Promotion Board, SG FoodID (Singapore Food Insights Database), pphtpc.hpb.gov.sg/web/sgfoodid, checked 2 Jan 2027, 1 bowl: Sliced fish soup (no milk) 151 kcal, 6 g fat, 561 g (F03020025, lab 2023); (with milk) 170, 500 g (F03020026, lab 2026); Double fish soup (no milk) 199, 552 g (F03020003, derived 2026); Fried fish soup (no milk) 250, 543 g (F03020014, lab 2023); (with milk) 317, 28.3 g fat, 598 g (F03020015, lab 2023); Sliced fish beehoon soup (no milk) 454, 811 g (F05060118); Fried fish beehoon soup (with milk) 619, 848 g (F05060059, derived 2026). Our sum: 619-454 = 165."}
+  ]
+ }
+}

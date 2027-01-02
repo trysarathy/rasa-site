@@ -23,3 +23,4 @@
 2026-12-30 run: both folders empty (no files).
 2026-12-31 run: both folders empty (no files).
 2027-01-01 run: both folders empty (no files).
+2027-01-02 run: both folders empty (no files).
